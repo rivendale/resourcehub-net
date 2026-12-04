@@ -366,55 +366,116 @@ def load_entries(entries_dir, schemas):
 
 # ---- render --------------------------------------------------------------------------------------
 
-CSS = """:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5b55;--line:#e3e0d8;--card:#ffffff;--accent:#2b5c8a;
---v:#2f6b3a;--u:#8a6a12;--h:#9a3a2a;--o:#55507a}
-@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ecebe6;--muted:#a3a198;--line:#2d2c29;--card:#1c1b19;
---accent:#86b4e0;--v:#7fbf88;--u:#d9b55a;--h:#e08a78;--o:#a9a3d6}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+LIGHT = "--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5b55;--line:#e3e0d8;--card:#ffffff;--accent:#2b5c8a;--v:#2f6b3a;--u:#8a6a12;--h:#9a3a2a;--o:#55507a;--on:#ffffff"
+DARK = "--bg:#141413;--fg:#ecebe6;--muted:#a3a198;--line:#2d2c29;--card:#1c1b19;--accent:#86b4e0;--v:#7fbf88;--u:#d9b55a;--h:#e08a78;--o:#a9a3d6;--on:#141413"
+# Appearance: no data-theme attribute is Auto (follows the system); theme.js sets light or dark from localStorage before first paint.
+CSS = ":root{" + LIGHT + ";color-scheme:light}\n" \
+    "@media (prefers-color-scheme:dark){:root:not([data-theme]){" + DARK + ";color-scheme:dark}}\n" \
+    'html[data-theme="dark"]{' + DARK + ';color-scheme:dark}\nhtml[data-theme="light"]{' + LIGHT + ";color-scheme:light}\n" + """*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
 font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
-header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px}
-header a.home{font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:4px 14px}nav a{color:var(--muted);text-decoration:none;white-space:nowrap}nav a[aria-current]{color:var(--fg);font-weight:600}
+header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+header a.home{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 6px;flex:1 1 auto}
+nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center;padding:0 8px;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav a[aria-current]{color:var(--fg);font-weight:600}
+.appearance{display:flex;align-items:center;gap:6px;font-size:.85rem;color:var(--muted)}
+.appearance select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 8px;min-height:44px}
+.appearance[hidden]{display:none}
 a{color:var(--accent)}h1{font-size:1.6rem;margin:28px 0 6px}p.lede{color:var(--muted);margin:0 0 20px}
 article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:14px 0}
 article h2{font-size:1.1rem;margin:0 0 4px}article p{margin:6px 0}.meta{color:var(--muted);font-size:.88rem}
 .tag{display:inline-block;font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:2px 4px 2px 0}
-.claim-verified{color:var(--v)}.claim-unverified{color:var(--u)}.claim-hype{color:var(--h)}.claim-opinion{color:var(--o)}
-.sections{display:grid;gap:12px}.sections article{margin:0}footer{margin-top:40px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:12px}
+.tag.claim-verified,.tag.claim-unverified,.tag.claim-hype,.tag.claim-opinion{color:var(--on);border-color:transparent;font-weight:600}
+.tag.claim-verified{background:var(--v)}.tag.claim-unverified{background:var(--u)}.tag.claim-hype{background:var(--h)}.tag.claim-opinion{background:var(--o)}
+.sections{display:grid;gap:12px}.sections article{margin:0}
+footer{margin-top:40px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:12px}
+footer p{margin:6px 0}.footlinks{display:flex;flex-wrap:wrap;gap:0 8px}
+footer a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 6px}
 dt{font-weight:600;margin-top:6px}dd{margin:0 0 4px}
 .disclaimer{color:var(--fg)}
 form.filter{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-start;margin:0 0 8px}
 form.filter label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted);flex:1 1 160px;min-width:0}
 form.filter input,form.filter select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);
-border-radius:6px;padding:0 8px;width:100%;height:2.4rem;margin-top:2px}
+border-radius:6px;padding:0 8px;width:100%;height:2.75rem;margin-top:2px}
+form.filter button{font:inherit;color:var(--on);background:var(--accent);border:0;border-radius:6px;padding:0 16px;min-height:44px;align-self:flex-end}
 #shown{color:var(--muted);font-size:.88rem;margin:0 0 4px}
 form.filter[hidden]{display:none}
+#recent{margin:24px 0}#recent h2{font-size:1.1rem;margin:0 0 6px}#recent ul{list-style:none;margin:0;padding:0}
+#recent li{border-top:1px solid var(--line)}#recent a{display:inline-flex;align-items:center;min-height:44px}
 """
 
-# Same-origin, no tracking, nothing stored: hides the cards that do not match the search box and the two selects.
+# Same-origin, no tracking, nothing stored, no network: hides the cards that do not match the search box and the
+# selects. Each select's name is the card attribute it matches (data-subject, data-claim, ...; a tag attribute
+# holds several space-separated values). State is kept in the URL query (?q=...&claim=...), per page.
 FILTER_JS = """(function () {
+  var quick = document.getElementById("quick");
+  if (quick) {
+    quick.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var q = quick.elements.q.value.trim();
+      location.href = "/" + quick.elements.section.value + "/" + (q ? "?q=" + encodeURIComponent(q) : "");
+    });
+    quick.hidden = false;
+  }
   var form = document.getElementById("filter");
   if (!form) return;
-  var cards = Array.prototype.slice.call(document.querySelectorAll("article[data-subject]"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("article[data-card]"));
   var shown = document.getElementById("shown");
-  function apply() {
-    var q = form.elements.q.value.trim().toLowerCase();
-    var subject = form.elements.subject.value, access = form.elements.access.value, n = 0;
+  var selects = Array.prototype.slice.call(form.querySelectorAll("select"));
+  var noun = shown.getAttribute("data-noun") || "shown";
+  function holds(card, name, want) {
+    return (card.getAttribute("data-" + name) || "").split(" ").indexOf(want) !== -1;
+  }
+  function apply(save) {
+    var q = form.elements.q.value.trim().toLowerCase(), n = 0, params = new URLSearchParams();
+    if (form.elements.q.value.trim()) params.set("q", form.elements.q.value.trim());
+    selects.forEach(function (s) { if (s.value) params.set(s.name, s.value); });
     cards.forEach(function (c) {
-      var ok = (!subject || c.getAttribute("data-subject") === subject) &&
-               (!access || c.getAttribute("data-access") === access) &&
-               (!q || c.textContent.toLowerCase().indexOf(q) !== -1);
+      var ok = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
+      selects.forEach(function (s) { if (ok && s.value && !holds(c, s.name, s.value)) ok = false; });
       c.hidden = !ok;
       if (ok) n++;
     });
-    shown.textContent = n + " of " + cards.length + " shown";
+    shown.textContent = n + " of " + cards.length + " " + noun;
+    if (save) {
+      var qs = params.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    }
   }
-  form.addEventListener("input", apply);
-  form.addEventListener("change", apply);
-  form.addEventListener("submit", function (e) { e.preventDefault(); apply(); });
+  var start = new URLSearchParams(location.search);
+  if (start.get("q")) form.elements.q.value = start.get("q");
+  selects.forEach(function (s) {
+    var v = start.get(s.name);
+    if (v && Array.prototype.some.call(s.options, function (o) { return o.value === v; })) s.value = v;
+  });
+  form.addEventListener("input", function () { apply(true); });
+  form.addEventListener("change", function () { apply(true); });
+  form.addEventListener("submit", function (e) { e.preventDefault(); apply(true); });
   form.hidden = false;
-  apply();
+  apply(false);
+})();
+"""
+
+# Same-origin and blocking, loaded in <head> so the chosen theme is on <html> before first paint (no flash). Auto is
+# the default and means no data-theme attribute; only an explicit Light or Dark is remembered, in localStorage.
+THEME_JS = """(function () {
+  var KEY = "rh-theme", root = document.documentElement, saved = "auto";
+  try { saved = localStorage.getItem(KEY) || "auto"; } catch (e) {}
+  if (saved !== "light" && saved !== "dark") saved = "auto";
+  function set(v) { if (v === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", v); }
+  set(saved);
+  document.addEventListener("DOMContentLoaded", function () {
+    var sel = document.getElementById("theme");
+    if (!sel) return;
+    sel.value = saved;
+    sel.addEventListener("change", function () {
+      saved = sel.value;
+      set(saved);
+      try { if (saved === "auto") localStorage.removeItem(KEY); else localStorage.setItem(KEY, saved); } catch (e) {}
+    });
+    sel.parentNode.hidden = false;
+  });
 })();
 """
 
@@ -424,18 +485,22 @@ def label(slug):
     return slug.replace("-", " ").capitalize()
 
 
+APPEARANCE = ('<label class="appearance" hidden>Appearance <select id="theme" name="theme">'
+              '<option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>')
+
+
 def page(title, body, current=None, desc=""):
     here = ' aria-current="page"'
     nav = "".join(f'<a href="/{s}/"{here if s == current else ""}>{esc(t)}</a>' for s, t, _ in SECTIONS)
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-<link rel="stylesheet" href="/style.css"><link rel="alternate" type="application/rss+xml" title="resourcehub.net" href="/feed.xml">
-</head><body><div class="wrap"><header><a class="home" href="/">resourcehub.net</a><nav>{nav}</nav></header>
+<link rel="stylesheet" href="/style.css"><script src="/theme.js"></script><link rel="alternate" type="application/rss+xml" title="resourcehub.net" href="/feed.xml">
+</head><body><div class="wrap"><header><a class="home" href="/">resourcehub.net</a><nav>{nav}</nav>{APPEARANCE}</header>
 <main>{body}</main>
-<footer>Every entry is also JSON (<a href="/index.json">index.json</a>, <a href="/llms.txt">llms.txt</a>,
-<a href="/feed.xml">RSS</a>). Source and review history: <a href="https://github.com/rivendale/resourcehub-net">github.com/rivendale/resourcehub-net</a>.
-A link is a reference, not an endorsement. <span class="disclaimer">{esc(DISCLAIMER)}</span></footer>
+<footer><p class="footlinks"><span>Every entry is also JSON:</span> <a href="/index.json">index.json</a> <a href="/llms.txt">llms.txt</a>
+<a href="/feed.xml">RSS</a> <a href="https://github.com/rivendale/resourcehub-net">Source and review history</a></p>
+<p>A link is a reference, not an endorsement. <span class="disclaimer">{esc(DISCLAIMER)}</span></p></footer>
 </div></body></html>
 """
 
@@ -454,14 +519,14 @@ def card(e):
     if s == "papers":
         tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in e["tags"])
         code = f' · {link(e["code"], "code")}' if e["code"] else ""
-        return (f'<article id="{esc(e["id"])}"><h2>{link(e["link"], e["title"])}</h2>'
+        return (f'<article id="{esc(e["id"])}" data-card data-claim="{esc(e["claim"])}" data-tag="{esc(" ".join(e["tags"]))}"><h2>{link(e["link"], e["title"])}</h2>'
                 f'<p class="meta">{esc(", ".join(e["authors"]))} · {esc(e["date"])} · {esc(e["publication"])}{code}</p>'
                 f'<p>{claim(e["claim"])} {esc(e["takeaway"])}</p><dl><dt>Key result</dt><dd>{esc(e["key_result"])}</dd>'
                 f'<dt>Why it matters</dt><dd>{esc(e["why_it_matters"])}</dd></dl><p>{tags}</p>{meta}</article>')
     if s == "people":
         links = " · ".join(link(u, k) for k, u in sorted(e["links"].items()))
         start = "".join(f"<li>{link(u)}</li>" for u in e["start_here"])
-        return (f'<article id="{esc(e["id"])}"><h2>{esc(e["name"])}</h2><p class="meta">{esc(e["affiliation"])} · {esc(e["focus"])}</p>'
+        return (f'<article id="{esc(e["id"])}" data-card><h2>{esc(e["name"])}</h2><p class="meta">{esc(e["affiliation"])} · {esc(e["focus"])}</p>'
                 f'<p>{esc(e["why"])}</p><p>{links}</p><dl><dt>Start here</dt><dd><ul>{start}</ul></dd></dl>{meta}</article>')
     if s == "sources":
         access = label(e["access"]) + (f' ({e["access_note"]})' if e.get("access_note") else "")
@@ -475,7 +540,7 @@ def card(e):
             check = f"link opened; {esc(note)}" if note else "link opened and read"
         else:
             check = f'{esc(e["link_check"])}: {esc(note)}'
-        return (f'<article id="{esc(e["id"])}" data-subject="{esc(e["subject"])}" data-access="{esc(e["access"])}" data-kind="{esc(e["kind"])}">'
+        return (f'<article id="{esc(e["id"])}" data-card data-claim="{esc(e["claim"])}" data-subject="{esc(e["subject"])}" data-access="{esc(e["access"])}" data-kind="{esc(e["kind"])}">'
                 f'<h2>{link(e["url"], e["name"])}</h2>'
                 f'<p class="meta">{esc(label(e["subject"]))} · {esc(e["kind"])} · access: {esc(access)}</p>'
                 f'<p>{claim(e["claim"])} {esc(e["provides"])}</p>'
@@ -484,13 +549,13 @@ def card(e):
     if s == "repos":
         rel = f'{e["releases_last_year"]} release{"" if e["releases_last_year"] == 1 else "s"} in the year to review'
         rel += f' (latest {esc(e["latest_release"])})' if e["latest_release"] else " (none published)"
-        return (f'<article id="{esc(e["id"])}"><h2>{link(e["url"], e["repo"])}</h2>'
+        return (f'<article id="{esc(e["id"])}" data-card data-focus="{esc(e["focus"])}"><h2>{link(e["url"], e["repo"])}</h2>'
                 f'<p class="meta">{esc(e["language"])} · {esc(e["license"])} · {e["stars_at_review"]:,} stars at review · last commit {esc(e["last_commit"])} · '
                 f'{e["open_issues"]:,} open issue{"" if e["open_issues"] == 1 else "s"} · {rel}</p>'
                 f'<p><span class="tag">Reviewed {esc(e["reviewed_on"])}</span><span class="tag">focus: {esc(e["focus"])}</span></p><p>{esc(e["what_it_is"])}</p>'
                 f'<dl><dt>Measured against</dt><dd>{esc(e["measured_against"])}</dd><dt>Why this focus</dt><dd>{esc(e["focus_reason"])}</dd>'
                 f'<dt>Does not do</dt><dd>{esc(e["does_not_do"])}</dd><dt>Tests and CI</dt><dd>{esc(e["tests_ci"])}</dd></dl>{meta}</article>')
-    return (f'<article id="{esc(e["id"])}"><h2>{link(e["link"], e["title"])}</h2>'
+    return (f'<article id="{esc(e["id"])}" data-card data-claim="{esc(e["claim"])}" data-tag="{esc(e["capability_tag"])}"><h2>{link(e["link"], e["title"])}</h2>'
             f'<p class="meta">{esc(e["date"])} · {esc(e["model_or_system"])} · <span class="tag">{esc(e["capability_tag"])}</span></p>'
             f'<p>{claim(e["claim"])} {esc(e["what_it_shows"])}</p>{meta}</article>')
 
@@ -501,16 +566,33 @@ def summary_line(e):
     return title, gist
 
 
-def source_filter(sources):
-    """Search box and subject/access selects for the sources page. Hidden until filter.js runs, so a reader without
-    JavaScript sees the full list rather than controls that do nothing."""
-    def options(field):
-        return "".join(f'<option value="{esc(v)}">{esc(label(v))}</option>' for v in sorted({e[field] for e in sources}))
+# Per section: (select name = card attribute, all-option text, entry field(s) that feed it). People has the search box only.
+FILTERS = {"sources": (("subject", "All subjects", ("subject",)), ("access", "Any access", ("access",)), ("claim", "Any claim", ("claim",))),
+           "papers": (("claim", "Any claim", ("claim",)), ("tag", "Any tag", ("tags",))),
+           "people": (),
+           "repos": (("focus", "Any focus", ("focus",)),),
+           "demos": (("claim", "Any claim", ("claim",)), ("tag", "Any capability", ("capability_tag",)))}
+NOUNS = {"sources": ("source", "sources"), "papers": ("paper", "papers"), "people": ("person", "people"),
+         "repos": ("repo review", "repo reviews"), "demos": ("demo", "demos")}
+
+
+def section_filter(section, entries):
+    """Search box and selects for a section page. Hidden until filter.js runs, so a reader without JavaScript sees
+    the full list rather than controls that do nothing."""
+    def options(fields):
+        vals = set()
+        for e in entries:
+            for f in fields:
+                v = e[f]
+                vals.update(v if isinstance(v, list) else [v])
+        return "".join(f'<option value="{esc(v)}">{esc(label(v))}</option>' for v in sorted(vals))
+    selects = "".join(f'<label>{esc(label(name))}<select name="{name}"><option value="">{esc(any_)}</option>{options(fields)}</select></label>'
+                      for name, any_, fields in FILTERS[section])
+    one, many = NOUNS[section]
+    note = ('<p class="meta">Listed alphabetically within each subject; the order is not a ranking.</p>' if section == "sources" else "")
     return (f'<form id="filter" class="filter" role="search" hidden><label>Search<input type="search" name="q" autocomplete="off"></label>'
-            f'<label>Subject<select name="subject"><option value="">All subjects</option>{options("subject")}</select></label>'
-            f'<label>Access<select name="access"><option value="">Any access</option>{options("access")}</select></label></form>'
-            f'<p id="shown" aria-live="polite">{len(sources)} source{"" if len(sources) == 1 else "s"}</p><p class="meta">Listed alphabetically within each subject; '
-            f'the order is not a ranking.</p><script src="/filter.js" defer></script>')
+            f'{selects}</form><p id="shown" data-noun="shown" aria-live="polite">{len(entries)} {one if len(entries) == 1 else many}</p>'
+            f'{note}<script src="/filter.js" defer></script>')
 
 
 def fault(point):
@@ -537,16 +619,24 @@ def render(entries, schemas, out):
     write(f"{out}/.nojekyll", "")
     write(f"{out}/robots.txt", "User-agent: *\nAllow: /\n")
     write(f"{out}/filter.js", FILTER_JS)
+    write(f"{out}/theme.js", THEME_JS)
+    label_of = {s: t for s, t, _ in SECTIONS}
     blocks = "".join(f'<article><h2><a href="/{s}/">{esc(t)}</a></h2><p>{esc(d)}</p><p class="meta">{len(entries[s])} entr{"y" if len(entries[s]) == 1 else "ies"}</p></article>'
                      for s, t, d in SECTIONS)
+    quick = ('<form id="quick" class="filter" role="search" action="/sources/" method="get" hidden><label>Search<input type="search" name="q" autocomplete="off"></label>'
+             '<label>In<select name="section">' + "".join(f'<option value="{s}">{esc(t)}</option>' for s, t, _ in SECTIONS)
+             + '</select></label><button type="submit">Search</button></form>')
+    recent = ('<section id="recent"><h2>Recently added</h2><ul>' + "".join(
+        f'<li><a href="/{e["section"]}/#{esc(e["id"])}">{esc(summary_line(e)[0])}</a> <span class="meta">{esc(label_of[e["section"]])} · added {esc(e["added"])}</span></li>'
+        for e in every[:5]) + '</ul></section>') if every else ""
     write(f"{out}/index.html", page("resourcehub.net", f'<h1>Resources, data and research</h1><p class="lede">A public directory of '
           f'data sources, research papers, people, open-source repository reviews and demos, each entry reviewed before it is published '
-          f'and available as JSON.</p><div class="sections">{blocks}</div>',
+          f'and available as JSON.</p>{quick}{recent}<div class="sections">{blocks}</div><script src="/filter.js" defer></script>',
           desc="A public, reviewed directory of data sources, research papers, people, repo reviews and demos."))
     for s, t, d in SECTIONS:
         body = "".join(card(e) for e in entries[s]) or '<p class="lede">No entries yet.</p>'
-        if s == "sources" and entries[s]:
-            body = source_filter(entries[s]) + body
+        if entries[s]:
+            body = section_filter(s, entries[s]) + body
         write(f"{out}/{s}/index.html", page(f"{t} · resourcehub.net", f"<h1>{esc(t)}</h1><p class=\"lede\">{esc(d)}</p>{body}", s, d))
         for e in entries[s]:
             write(f"{out}/entries/{s}/{e['id']}.json", json.dumps(e, indent=2, ensure_ascii=False, sort_keys=True) + "\n")
