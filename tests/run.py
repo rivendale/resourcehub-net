@@ -526,6 +526,31 @@ check("ux-theme-js", "localStorage" in tjs and "data-theme" in tjs and "try" in 
       and not _re2.search(r"fetch\(|XMLHttpRequest|sendBeacon", tjs), tjs[:200])
 check("ux-theme-hidden-without-js", 'class="appearance" hidden>' in home and ".appearance[hidden]{display:none}" in ucss)
 
+# F61 (#10): the four gaps in the F56-F60 checks above
+# (1) every section's cards carry data-card; sources carry data-claim; demos carry data-tag (and data-claim)
+for sec in SECTIONS:
+    arts = _re2.findall(r"<article\b[^>]*>", read(f"{uo}/{sec}/index.html"))
+    check(f"ux-data-card:{sec}", len(arts) >= 1 and all(" data-card" in a for a in arts), str(arts[:2]))
+src_arts = _re2.findall(r"<article\b[^>]*>", read(f"{uo}/sources/index.html"))
+check("ux-data-claim:sources", src_arts and all('data-claim="verified"' in a for a in src_arts), str(src_arts[:2]))
+demo_arts = _re2.findall(r"<article\b[^>]*>", read(f"{uo}/demos/index.html"))
+check("ux-data-tag:demos", demo_arts and all('data-tag="coding"' in a for a in demo_arts), str(demo_arts[:2]))
+# (2) the home quick search: its id, its section select, and the handler that reads both in filter.js
+quick_form = _re2.search(r'<form id="quick"[^>]*>.*?</form>', home, _re2.S)
+check("ux-quick-form", quick_form and 'name="section"' in quick_form.group(0) and 'name="q"' in quick_form.group(0), home[:200])
+check("ux-quick-handler", 'getElementById("quick")' in fjs and "quick.elements.section.value" in fjs
+      and "quick.elements.q.value" in fjs and 'addEventListener("submit"' in fjs, fjs[:300])
+# (3) nav and footer targets are flex boxes at least 44 px each way
+for sel in ("nav a", "footer a"):
+    rule = _re2.search(_re2.escape(sel) + r"\{([^}]*)\}", ucss)
+    body = rule.group(1) if rule else ""
+    check(f"ux-target-box:{sel}", "display:inline-flex" in body and "min-width:44px" in body and "min-height:44px" in body, body)
+# (4) filled claim pills use --on for text, and --on exists in every theme block (Auto-dark, Dark, Light, default)
+check("ux-claim-text-on", all(_re2.search(r"\.tag\.claim-" + c + r"\b[^{]*\{[^}]*(?<![-\w])color:var\(--on\)", ucss)
+                             for c in ("verified", "unverified", "hype", "opinion")), ucss[-300:])
+theme_blocks = _re2.findall(r"(?:^|\{|\n)((?::root|html\[data-theme=\"(?:dark|light)\"\]|:root:not\(\[data-theme\]\))\{[^}]*\})", ucss)
+check("ux-on-both-themes", len(theme_blocks) == 4 and all("--on:#" in b for b in theme_blocks), str(theme_blocks))
+
 failed = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("ok   " if ok else "FAIL ") + name + ("" if ok else f"  {detail}"))
