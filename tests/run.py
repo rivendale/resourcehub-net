@@ -478,6 +478,54 @@ def snapshot(o):
     return {os.path.relpath(os.path.join(r, f), o): open(os.path.join(r, f), "rb").read() for r, _, fs in os.walk(o) for f in fs}
 check("deterministic", p1.returncode == 0 and p2.returncode == 0 and snapshot(o1) == snapshot(o2))
 
+# F56-F60: UX wave 3 (filters on every section, home search and recent strip, 44 px targets, filled pills, appearance)
+import re as _re2
+ux = all_valid()
+for i, day in enumerate(("2026-10-20", "2026-10-21", "2026-10-22")):   # three older papers: 8 entries in all
+    extra = copy.deepcopy(BASE["papers"]); extra["id"] = f"older-paper-{i}"; extra["added"] = day
+    extra["title"] = f"Older paper {i}"; extra["tags"] = ["alpha", "beta"] if i else ["alpha"]
+    ux.append(extra)
+p, uo = build(write_tree(ux))
+check("ux-build", p.returncode == 0, p.stderr.strip()[:200])
+home = read(f"{uo}/index.html"); ucss = read(f"{uo}/style.css"); fjs = read(f"{uo}/filter.js"); tjs = read(f"{uo}/theme.js")
+# F56: every section page carries the filter, its cards carry the attributes it filters on, state lives in the URL
+for sec in SECTIONS:
+    pg = read(f"{uo}/{sec}/index.html")
+    check(f"ux-filter-form:{sec}", '<form id="filter" class="filter" role="search" hidden>' in pg and 'type="search"' in pg
+          and '<script src="/filter.js" defer></script>' in pg and 'id="shown"' in pg, pg[:120])
+check("ux-filter-claim-select", all('name="claim"' in read(f"{uo}/{s_}/index.html") for s_ in ("sources", "papers", "demos")))
+check("ux-filter-tag-select", 'name="tag"' in read(f"{uo}/papers/index.html") and 'value="alpha"' in read(f"{uo}/papers/index.html")
+      and 'name="tag"' in read(f"{uo}/demos/index.html"))
+check("ux-filter-focus-select", 'name="focus"' in read(f"{uo}/repos/index.html"))
+check("ux-card-attrs", 'data-claim="verified"' in read(f"{uo}/papers/index.html") and 'data-tag="ai-forecasting"' in read(f"{uo}/papers/index.html")
+      and 'data-focus=' in read(f"{uo}/repos/index.html") and 'data-claim=' in read(f"{uo}/demos/index.html"))
+check("ux-filter-url", "URLSearchParams" in fjs and "history.replaceState" in fjs and "location.search" in fjs, fjs[:120])
+check("ux-filter-no-network", not _re2.search(r"fetch\(|XMLHttpRequest|sendBeacon|WebSocket|localStorage", fjs), "filter.js talks to the network or stores")
+# F57: home quick search and the Recently Added strip (five newest by added, then id)
+check("ux-home-search", 'role="search"' in home and 'type="search"' in home and '<script src="/filter.js" defer></script>' in home, home[:200])
+m = _re2.search(r'<section[^>]*id="recent"[^>]*>(.*?)</section>', home, _re2.S)
+strip = m.group(1) if m else ""
+want = [e for e in sorted(ux, key=lambda e: (e["added"], e["id"]), reverse=True)][:5]
+got = _re2.findall(r'href="/([a-z]+)/#([a-z0-9-]+)"', strip)
+check("ux-recent-five", len(got) == 5 and got == [(e["section"], e["id"]) for e in want], str(got))
+check("ux-recent-dates", all(e["added"] in strip for e in want) and "older-paper-0" not in strip, strip[:200])
+# F58: nav and footer targets are at least 44 px
+check("ux-targets-44", _re2.search(r"nav a\{[^}]*min-height:44px", ucss) and _re2.search(r"footer a\{[^}]*min-height:44px", ucss)
+      and _re2.search(r"footer a\{[^}]*min-width:44px", ucss), ucss[-300:])
+# F59: claim pills are filled
+check("ux-claim-filled", all(_re2.search(rf"\.tag\.claim-{c}\{{[^}}]*background:var\(--{k}\)", ucss)
+                             for c, k in (("verified", "v"), ("unverified", "u"), ("hype", "h"), ("opinion", "o"))), ucss[-300:])
+# F60: Light / Dark / Auto, default Auto, remembered, applied before first paint by a same-origin blocking script
+check("ux-theme-script-head", _re2.search(r'<head>.*<script src="/theme\.js"></script>.*</head>', home, _re2.S)
+      and all(_re2.search(r'<script src="/theme\.js"></script>', read(os.path.join(r, f))) for r, _, fs in os.walk(uo) for f in fs if f.endswith(".html")))
+check("ux-theme-no-inline", not _re2.search(r"<script(?![^>]*\bsrc=)[^>]*>", home) and not _re2.search(r"\son[a-z]+=", home) and "<style" not in home)
+check("ux-theme-toggle", all(w in home for w in ("Light", "Dark", "Auto")) and 'id="theme"' in home)
+check("ux-theme-css", 'html[data-theme="dark"]' in ucss and 'html[data-theme="light"]' in ucss
+      and ":not([data-theme])" in ucss and "prefers-color-scheme:dark" in ucss, ucss[:200])
+check("ux-theme-js", "localStorage" in tjs and "data-theme" in tjs and "try" in tjs and "auto" in tjs.lower()
+      and not _re2.search(r"fetch\(|XMLHttpRequest|sendBeacon", tjs), tjs[:200])
+check("ux-theme-hidden-without-js", 'class="appearance" hidden>' in home and ".appearance[hidden]{display:none}" in ucss)
+
 failed = [r for r in results if not r[1]]
 for name, ok, detail in results:
     print(("ok   " if ok else "FAIL ") + name + ("" if ok else f"  {detail}"))
