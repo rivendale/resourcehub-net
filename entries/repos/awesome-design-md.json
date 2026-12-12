@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-12",
+  "agent_written": true,
+  "does_not_do": "The files are a third party's reading of other companies' public websites, not those companies' own design systems, and nothing says any brand reviewed them. It ships no tooling, schema or validator for the format. Copying a named brand's look into another product raises questions the repository does not address. The README also points to a request service at getdesign.md, including private requests.",
+  "focus": "medium",
+  "focus_reason": "Useful as worked examples of the DESIGN.md format: 134 files, each a long section-by-section spec of colors, type, spacing and components. MIT licensed and updated the day of review. As a source to copy from it is weaker, because every file describes someone else's brand. A site gets more from writing its own DESIGN.md in the same shape.",
+  "id": "awesome-design-md",
+  "language": "Markdown",
+  "last_commit": "2026-12-11",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: a plain-text visual contract (DESIGN.md) that a coding agent reads to keep a site's pages consistent.",
+  "open_issues": 306,
+  "pushed": "2026-12-11",
+  "releases_last_year": 0,
+  "repo": "VoltAgent/awesome-design-md",
+  "reviewed": true,
+  "reviewed_by": "desktop agent",
+  "reviewed_on": "2026-12-12",
+  "section": "repos",
+  "sources": [
+    "https://github.com/VoltAgent/awesome-design-md"
+  ],
+  "stars_at_review": 139282,
+  "tests_ci": "No tests and no CI workflows; .github holds only a funding file and an issue template.",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "what_it_is": "A collection of DESIGN.md files, one per well-known website (134 at review), each describing that site's colors, typography, spacing, components and layout rules in Markdown, so a coding agent can build pages in a matching style."
+}
