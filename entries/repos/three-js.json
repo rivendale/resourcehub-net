@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Not a complete game engine: it ships no built-in rigid-body physics solver, audio mixer, multiplayer sync, or visual scene editor beyond a basic web editor. Projects that need full rigid-body physics, asset pipelines, or UI layout have to add separate libraries or write their own.",
+  "focus": "high",
+  "focus_reason": "Widely adopted MIT-licensed WebGL and WebGPU rendering library with 121,265 stars, active daily commits (last commit 2026-12-15), five tagged releases in the past year (latest r187 on 2026-10-30), and an llms.txt plus AGENTS.md in the repository root.",
+  "id": "three-js",
+  "language": "JavaScript",
+  "last_commit": "2026-12-15",
+  "latest_release": "r187 (2026-10-30)",
+  "license": "MIT",
+  "measured_against": "Need: a zero-royalty, MIT-licensed 3D rendering library for browser games and interactive web visualizations.",
+  "open_issues": 245,
+  "pushed": "2026-12-15",
+  "releases_last_year": 5,
+  "repo": "mrdoob/three.js",
+  "reviewed": true,
+  "reviewed_by": "desktop agent",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/mrdoob/three.js"
+  ],
+  "stars_at_review": 121265,
+  "tests_ci": "Has a test/ suite and 7 GitHub Actions workflows including ci.yml, report-e2e.yml, read-size.yml, and codeql-code-scanning.yml.",
+  "url": "https://github.com/mrdoob/three.js",
+  "what_it_is": "A JavaScript 3D graphics library providing scene graphs, cameras, materials, shaders, loaders, and WebGL/WebGPU renderers for browser applications."
+}

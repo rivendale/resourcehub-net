@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not guarantee coverage against novel prompt-injection or business-logic attacks without custom test suites, and some enterprise dashboard or team features live outside the core local CLI.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed TypeScript CLI and library with 28,448 stars, 64 releases in the past year (latest 0.128.0 on 2026-12-13), and declarative YAML configs that fit directly into local pre-PR checks and CI pipelines.",
+  "id": "promptfoo",
+  "language": "TypeScript",
+  "last_commit": "2026-12-14",
+  "latest_release": "0.128.0 (2026-12-13)",
+  "license": "MIT",
+  "measured_against": "Need: a local, CI-friendly tool for regression-testing prompts, agents, and LLM security assertions across providers.",
+  "open_issues": 183,
+  "pushed": "2026-12-15",
+  "releases_last_year": 64,
+  "repo": "promptfoo/promptfoo",
+  "reviewed": true,
+  "reviewed_by": "desktop agent",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/promptfoo/promptfoo"
+  ],
+  "stars_at_review": 28448,
+  "tests_ci": "Has a test/ suite with Vitest configs (unit, integration, smoke) and 19 GitHub Actions workflows including codeql.yml and docker.yml.",
+  "url": "https://github.com/promptfoo/promptfoo",
+  "what_it_is": "A command-line tool and library for declarative prompt evaluation, multi-model comparison, and automated red-teaming of LLM applications and agents."
+}

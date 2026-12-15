@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Ships no automated test suite, CI workflows, or versioned releases; skills and demo scripts are reference examples rather than hardened production packages, and callers must pin commits and supply their own API keys.",
+  "focus": "medium",
+  "focus_reason": "Apache-2.0 repository from Google's Gemini team (7,864 stars, last commit 2026-12-08) packaging portable SKILL.md workflows and plugin manifests (.agents, .claude-plugin, .codex-plugin, .cursor-plugin) for cross-harness reuse.",
+  "id": "gemini-demolab",
+  "language": "JavaScript",
+  "last_commit": "2026-12-08",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "measured_against": "Need: permissively licensed reference SKILL.md modules and scripts showing cross-agent skill packaging patterns.",
+  "open_issues": 1,
+  "pushed": "2026-12-08",
+  "releases_last_year": 0,
+  "repo": "google-gemini/demolab",
+  "reviewed": true,
+  "reviewed_by": "desktop agent",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/google-gemini/demolab"
+  ],
+  "stars_at_review": 7864,
+  "tests_ci": "No tests and no CI workflows in .github/workflows; repository holds skills/, plugin manifests, and helper scripts.",
+  "url": "https://github.com/google-gemini/demolab",
+  "what_it_is": "An Apache-2.0 collection of portable agent skills, prompts, and reproduction scripts published by Google's Gemini team for multimodal and frontend workflows."
+}
