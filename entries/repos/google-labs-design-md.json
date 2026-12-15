@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not generate visual designs automatically or replace CSS/component review; it defines a plain-text contract format and reference packages, so enforcing the rules in a real site still requires repo-specific checks.",
+  "focus": "high",
+  "focus_reason": "Apache-2.0 specification and TypeScript workspace from Google Labs (30,013 stars, last commit 2026-12-09, 5 releases in the past year, latest 0.4.0 on 2026-07-27) that defines how to hand coding agents a persistent, human-readable visual system.",
+  "id": "google-labs-design-md",
+  "language": "TypeScript",
+  "last_commit": "2026-12-09",
+  "latest_release": "0.4.0 (2026-07-27)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: an open format specification for keeping visual tokens, layout rules, and brand constraints consistent across agent-edited websites.",
+  "open_issues": 27,
+  "pushed": "2026-12-10",
+  "releases_last_year": 5,
+  "repo": "google-labs-code/design.md",
+  "reviewed": true,
+  "reviewed_by": "desktop agent",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/google-labs-code/design.md"
+  ],
+  "stars_at_review": 30013,
+  "tests_ci": "Has 1 GitHub Actions workflow (test.yml) covering the TypeScript monorepo packages and examples.",
+  "url": "https://github.com/google-labs-code/design.md",
+  "what_it_is": "An Apache-2.0 format specification, philosophy guide, and TypeScript tooling for describing a visual identity and design system to coding agents in a DESIGN.md file."
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not perform semantic icon redesign or hand-tuned Bezier simplification like a human vector illustrator; noisy photographs or low-contrast gradients still produce large path counts unless color precision and speckle thresholds are tuned.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed Rust raster-to-SVG vectorizer with CLI, Python, Node, and WebAssembly targets, active maintenance (last commit 2026-12-15), 5 releases in the past year (1.0.0 on 2026-11-30), and zero open issues at review.",
+  "id": "vtracer",
+  "language": "Rust",
+  "last_commit": "2026-12-15",
+  "latest_release": "1.0.0 (2026-11-30)",
+  "license": "MIT",
+  "measured_against": "Need: an offline, permissively licensed tool to convert PNG illustrations, icons, and logos into clean SVG paths without cloud services.",
+  "open_issues": 0,
+  "pushed": "2026-12-15",
+  "releases_last_year": 5,
+  "repo": "visioncortex/vtracer",
+  "reviewed": true,
+  "reviewed_by": "desktop agent",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/visioncortex/vtracer"
+  ],
+  "stars_at_review": 7782,
+  "tests_ci": "Rust workspace under crates/ with 3 GitHub Actions workflows (rust.yml, python.yml, release.yml); no separate repository-root tests/ folder.",
+  "url": "https://github.com/visioncortex/vtracer",
+  "what_it_is": "A Rust raster-to-vector converter that traces color and monochrome bitmaps into stacked SVG polygons or splines via CLI, Python bindings, or browser WebAssembly."
+}

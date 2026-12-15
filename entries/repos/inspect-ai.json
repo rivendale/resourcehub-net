@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not include hosted model inference or pre-paid API credits; callers supply their own model keys or local endpoints, and benchmark datasets must be sourced or authored separately. Large agentic evals still require Docker or sandbox setup.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed Python evaluation harness maintained by the UK AI Security Institute with active commits (last commit 2026-12-15), 20 releases in the past year (latest 0.3.297 on 2026-12-09), built-in sandboxing, and a structured log viewer for reproducible model and agent checks.",
+  "id": "inspect-ai",
+  "language": "Python",
+  "last_commit": "2026-12-15",
+  "latest_release": "0.3.297 (2026-12-09)",
+  "license": "MIT",
+  "measured_against": "Need: an open-source, reproducible evaluation framework for testing LLM prompts, tool use, and coding-agent safety boundaries locally.",
+  "open_issues": 427,
+  "pushed": "2026-12-15",
+  "releases_last_year": 20,
+  "repo": "UKGovernmentBEIS/inspect_ai",
+  "reviewed": true,
+  "reviewed_by": "desktop agent",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/UKGovernmentBEIS/inspect_ai"
+  ],
+  "stars_at_review": 3541,
+  "tests_ci": "Has a tests/ directory and 18 GitHub Actions workflows including pr-gate.yml, build.yml, docker.yml, and log_viewer.yml.",
+  "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+  "what_it_is": "An extensible Python framework for writing, running, scoring, and inspecting large language model and tool-using agent evaluations across multiple model providers."
+}
