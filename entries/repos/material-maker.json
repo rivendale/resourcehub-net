@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not sculpt or rig 3D geometry; it authors procedural PBR materials and paints textures onto existing meshes.",
+  "focus": "high",
+  "focus_reason": "MIT procedural texture and 3D model painting tool built on Godot with 6,526 stars, active commits (2026-12-05), 5 releases in the past year (latest 1.8 on 2026-10-25), and 4 build workflows.",
+  "id": "material-maker",
+  "language": "GDScript",
+  "last_commit": "2026-12-05",
+  "latest_release": "1.8 (2026-10-25)",
+  "license": "MIT",
+  "measured_against": "Need: an open-source procedural PBR texture and shared grime/wear material generator compatible with Godot and Three.js pipelines.",
+  "open_issues": 322,
+  "pushed": "2026-12-05",
+  "releases_last_year": 5,
+  "repo": "RodZill4/material-maker",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/RodZill4/material-maker"
+  ],
+  "stars_at_review": 6526,
+  "tests_ci": "Maintains 4 GitHub Actions workflows including dev-desktop-builds.yml, godot-templates-build.yml, and html5-build.yml.",
+  "url": "https://github.com/RodZill4/material-maker",
+  "what_it_is": "An open-source procedural PBR texture authoring and 3D model painting tool built on the Godot game engine."
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not guarantee smooth out-of-the-box acceleration on every mid-range AMD GPU without ROCm verification; CPU fallback is slow and heavy on system RAM.",
+  "focus": "high",
+  "focus_reason": "MIT local music generation model and codebase with 16,066 stars, active commits (2026-12-14), 13 releases in the past year (latest v0.1.8 on 2026-05-18), and CI workflows including CodeQL and container builds.",
+  "id": "ace-step-1-5",
+  "language": "Python",
+  "last_commit": "2026-12-14",
+  "latest_release": "v0.1.8 (2026-05-18)",
+  "license": "MIT",
+  "measured_against": "Need: an open-weight, permissively licensed local music generator for royalty-free game soundtracks and background beds.",
+  "open_issues": 180,
+  "pushed": "2026-12-14",
+  "releases_last_year": 13,
+  "repo": "ACE-Music/ACE-Step-1.5",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/ACE-Music/ACE-Step-1.5"
+  ],
+  "stars_at_review": 16066,
+  "tests_ci": "Maintains 4 GitHub Actions workflows including codeql.yml, container.yml, and docs.yml.",
+  "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+  "what_it_is": "An open-source local music generation model and Python toolkit supporting CUDA, Apple Silicon, AMD, Intel, and CPU backends."
+}

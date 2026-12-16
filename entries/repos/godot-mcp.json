@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not sandbox untrusted Godot projects (Godot executes project scripts) and carries no GitHub Actions CI workflows; run only behind a gated lease on trusted workspaces.",
+  "focus": "medium",
+  "focus_reason": "MIT JavaScript MCP server for driving Godot 4 editor runs and capturing debug output (7,103 stars, 75 open issues, 0.1.1 on npm 2026-02-03); rated medium because it has no CI workflows and last commit on 2026-04-16.",
+  "id": "godot-mcp",
+  "language": "JavaScript",
+  "last_commit": "2026-04-16",
+  "latest_release": "0.1.1 on npm (2026-02-03)",
+  "license": "MIT",
+  "measured_against": "Need: a gated MCP bridge for launching Godot 4 projects and reading scene/debug output from coding agents.",
+  "open_issues": 75,
+  "pushed": "2026-04-16",
+  "releases_last_year": 1,
+  "repo": "Coding-Solo/godot-mcp",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/Coding-Solo/godot-mcp"
+  ],
+  "stars_at_review": 7103,
+  "tests_ci": "No GitHub Actions workflows or tagged releases at review; requires pinned source review and local workspace gate.",
+  "url": "https://github.com/Coding-Solo/godot-mcp",
+  "what_it_is": "An MCP server that connects AI agents to the Godot game engine to launch the editor, run projects, and capture debug output."
+}

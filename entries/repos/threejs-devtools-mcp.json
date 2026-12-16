@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not ship a game engine or secure remote multi-tenant access; bind strictly to localhost during local development and name scene meshes for reliable lookup.",
+  "focus": "high",
+  "focus_reason": "MIT TypeScript MCP server giving coding agents live inspection over Three.js scenes, materials, shaders, and lights (151 stars, 1 open issue, 6 releases in the past year, latest v0.5.0 on 2026-10-14, ci.yml workflow).",
+  "id": "threejs-devtools-mcp",
+  "language": "TypeScript",
+  "last_commit": "2026-10-14",
+  "latest_release": "v0.5.0 (2026-10-14)",
+  "license": "MIT",
+  "measured_against": "Need: a live browser-side Three.js scene inspector and screenshot bridge controllable by local coding agents.",
+  "open_issues": 1,
+  "pushed": "2026-10-14",
+  "releases_last_year": 6,
+  "repo": "DmitriyGolub/threejs-devtools-mcp",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/DmitriyGolub/threejs-devtools-mcp"
+  ],
+  "stars_at_review": 151,
+  "tests_ci": "Has GitHub Actions ci.yml workflow and tagged npm/GitHub releases up to v0.5.0.",
+  "url": "https://github.com/DmitriyGolub/threejs-devtools-mcp",
+  "what_it_is": "An MCP server that lets AI coding agents inspect and edit live Three.js scenes, materials, shaders, and lights in real time."
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not edit live-action video or include built-in audio mastering; release cadence slowed in 2026 (no tagged releases in the past 12 months).",
+  "focus": "medium",
+  "focus_reason": "MIT TypeScript programmatic animation library with 21,151 stars and verify/docs/publish CI workflows, rated medium because the latest tagged release was 2025-02-16 and last commit was 2026-07-02.",
+  "id": "motion-canvas",
+  "language": "TypeScript",
+  "last_commit": "2026-07-02",
+  "latest_release": "v3.18.0-alpha.0 (2025-02-16)",
+  "license": "MIT",
+  "measured_against": "Need: a code-first TypeScript motion-graphics editor for repeatable explainer animations and game trailer title cards.",
+  "open_issues": 181,
+  "pushed": "2026-07-02",
+  "releases_last_year": 0,
+  "repo": "motion-canvas/motion-canvas",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/motion-canvas/motion-canvas"
+  ],
+  "stars_at_review": 21151,
+  "tests_ci": "Maintains 3 GitHub Actions workflows: verify.yml, docs.yml, and publish.yml.",
+  "url": "https://github.com/motion-canvas/motion-canvas",
+  "what_it_is": "A TypeScript library and real-time browser editor for authoring procedural vector and diagram animations as code."
+}
