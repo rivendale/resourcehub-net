@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Research foundation model for financial OHLCV candlestick sequences (per README, accepted at AAAI 2026); does not provide market data feeds, broker execution, or investment advice, and has no GitHub releases or .github/workflows files.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed financial time-series foundation model repository (HF weights under NeoQuasar also tagged MIT) with 49,735 stars and last commit on 2026-04-13. Includes fine-tuning scripts and one regression test file under tests/, with no GitHub releases or .github/workflows files.",
+  "id": "kronos",
+  "language": "Python",
+  "last_commit": "2026-04-13",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: an open-weight foundation model for experimenting with financial candlestick (K-line) sequence modeling.",
+  "open_issues": 227,
+  "pushed": "2026-04-13",
+  "releases_last_year": 0,
+  "repo": "shiyu-coder/Kronos",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/shiyu-coder/Kronos",
+    "https://github.com/shiyu-coder/Kronos/blob/master/LICENSE",
+    "https://huggingface.co/NeoQuasar"
+  ],
+  "stars_at_review": 49735,
+  "tests_ci": "One regression test file under tests/ (test_kronos_regression.py); no .github/workflows files.",
+  "url": "https://github.com/shiyu-coder/Kronos",
+  "what_it_is": "An open-source foundation model and tokenizer in Python trained on financial candlestick (K-line) data from global exchanges, with inference and fine-tuning scripts."
+}

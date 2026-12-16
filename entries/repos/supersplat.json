@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Edits, cleans, crops, and exports existing 3D Gaussian Splats in the browser; does not train Gaussian Splats from raw photos or convert splats into rigged game meshes.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed browser 3D Gaussian Splat editor from PlayCanvas with 10,832 stars, commits on 2026-12-04, 75 GitHub releases in the past year (latest v3.10.2 on 2026-12-04), a test/ directory, and 1 workflow file under .github/workflows.",
+  "id": "supersplat",
+  "language": "TypeScript",
+  "last_commit": "2026-12-04",
+  "latest_release": "v3.10.2 (2026-12-04)",
+  "license": "MIT",
+  "measured_against": "Need: an open-source browser editor for inspecting, pruning, and exporting 3D Gaussian Splat scenes.",
+  "open_issues": 103,
+  "pushed": "2026-12-07",
+  "releases_last_year": 75,
+  "repo": "playcanvas/supersplat",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/playcanvas/supersplat",
+    "https://github.com/playcanvas/supersplat/blob/main/LICENSE"
+  ],
+  "stars_at_review": 10832,
+  "tests_ci": "Test directory under test/; 1 workflow file under .github/workflows (ci.yml).",
+  "url": "https://github.com/playcanvas/supersplat",
+  "what_it_is": "An open-source web-based editor for inspecting, editing, cleaning, and exporting 3D Gaussian Splats built in TypeScript by PlayCanvas."
+}

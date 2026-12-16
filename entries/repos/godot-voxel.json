@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Targets Godot Engine 4 as a C++ module or GDExtension; does not run in Three.js or browser-only JS engines without Godot, and is not a general-purpose game template or asset pack.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed C++ volumetric terrain module for Godot 4 with 4,425 stars, commits on 2026-12-11, 4 GitHub releases in the past year (latest v1.7 on 2026-08-20), C++ tests under tests/, and 9 workflow files under .github/workflows.",
+  "id": "godot-voxel",
+  "language": "C++",
+  "last_commit": "2026-12-11",
+  "latest_release": "v1.7 (2026-08-20)",
+  "license": "MIT",
+  "measured_against": "Need: real-time volumetric and destructible voxel terrain support for Godot 4 games.",
+  "open_issues": 252,
+  "pushed": "2026-12-11",
+  "releases_last_year": 4,
+  "repo": "Zylann/godot_voxel",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/Zylann/godot_voxel",
+    "https://github.com/Zylann/godot_voxel/blob/master/LICENSE.md"
+  ],
+  "stars_at_review": 4425,
+  "tests_ci": "C++ test suite under tests/; 9 workflow files under .github/workflows covering Linux, macOS, Windows, Mono, GDExtension builds and fuzzing.",
+  "url": "https://github.com/Zylann/godot_voxel",
+  "what_it_is": "A C++ module and GDExtension for creating and editing volumetric voxel terrains in Godot Engine 4."
+}
