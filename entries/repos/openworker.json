@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not provide hosted LLM API keys or enterprise compliance controls out of the box; still on a v0.x release cadence with active API churn.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed desktop agent app and harness SDK with 23,646 stars, daily commits (2026-12-16), 9 GitHub releases in the past year (stable v0.3.1 on 2026-10-05; prerelease skills-v0.1.0-beta.2 on 2026-11-07), tests/, and CI, offset by 232 open issues.",
+  "id": "openworker",
+  "language": "Python",
+  "last_commit": "2026-12-16",
+  "latest_release": "skills-v0.1.0-beta.2 (2026-11-07)",
+  "license": "MIT",
+  "measured_against": "Need: an MIT-licensed agent harness SDK and desktop shell for packaging repeatable skill-driven workflows.",
+  "open_issues": 232,
+  "pushed": "2026-12-16",
+  "releases_last_year": 9,
+  "repo": "andrewyng/openworker",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/andrewyng/openworker"
+  ],
+  "stars_at_review": 23646,
+  "tests_ci": "Has a tests/ directory, pyproject.toml, and GitHub Actions workflows including ci.yml, harness-packages.yml, and sdk-skills.yml.",
+  "url": "https://github.com/andrewyng/openworker",
+  "what_it_is": "A Python desktop app and agent harness SDK with skill packaging for building local AI assistant workflows."
+}

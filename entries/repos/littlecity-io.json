@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not provide a reusable game engine, multiplayer backend, or tagged library releases; it is a standalone browser game repository.",
+  "focus": "low",
+  "focus_reason": "MIT-licensed TypeScript browser sandbox city builder with 465 stars, active commits (2026-12-15), vitest suite, and gate CI; useful as a compact hand-drawn web-game reference rather than a dependency.",
+  "id": "littlecity-io",
+  "language": "TypeScript",
+  "last_commit": "2026-12-15",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: a small, MIT-licensed browser game reference showing tactile hand-drawn rendering and mobile-friendly controls.",
+  "open_issues": 3,
+  "pushed": "2026-12-15",
+  "releases_last_year": 0,
+  "repo": "yaoderek/littlecity.io",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/yaoderek/littlecity.io"
+  ],
+  "stars_at_review": 465,
+  "tests_ci": "Has a tests/ directory, vitest.config.ts, and GitHub Actions workflows gate.yml and forum-health.yml.",
+  "url": "https://github.com/yaoderek/littlecity.io",
+  "what_it_is": "A small MIT-licensed hand-drawn browser sandbox city builder written in TypeScript that runs on desktop and mobile browsers."
+}

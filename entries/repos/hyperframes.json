@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not replace a full color-grading NLE or ship proprietary video generation models; rendering relies on local browser/media tooling and user-supplied footage or assets.",
+  "focus": "high",
+  "focus_reason": "Apache-2.0 TypeScript HTML-based video editor with 106,815 stars, active daily commits (2026-12-15), 734 releases in the past year (latest v0.10.46 on 2026-12-15), AGENTS.md, and CI plus CodeQL workflows.",
+  "id": "hyperframes",
+  "language": "TypeScript",
+  "last_commit": "2026-12-15",
+  "latest_release": "v0.10.46 (2026-12-15)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: a scriptable, permissively licensed video composition and editing workflow controllable by coding agents.",
+  "open_issues": 100,
+  "pushed": "2026-12-16",
+  "releases_last_year": 734,
+  "repo": "heygen-com/hyperframes",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/heygen-com/hyperframes"
+  ],
+  "stars_at_review": 106815,
+  "tests_ci": "Has test-utils/, Dockerfile.test, and GitHub Actions workflows including ci.yml and codeql.yml.",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "what_it_is": "An open-source HTML and TypeScript video editor and CLI designed for creating and editing footage programmatically with coding agents or its Studio app."
+}

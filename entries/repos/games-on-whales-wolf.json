@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not run natively on Windows or macOS hosts and does not include games or GPU drivers; requires a Linux Docker host (supports hardware encoders as well as CPU software encoding via x264enc).",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed C++ self-hosted game and desktop streaming server with 2,453 stars, 2 releases in the past year (latest v2026.12 on 2026-12-01), AGENTS.md, tests/, and Linux build CI.",
+  "id": "games-on-whales-wolf",
+  "language": "C++",
+  "last_commit": "2026-11-28",
+  "latest_release": "v2026.12 (2026-12-01)",
+  "license": "MIT",
+  "measured_against": "Need: a self-hosted, MIT-licensed streaming server for running containerized Linux desktops and games over a home LAN.",
+  "open_issues": 96,
+  "pushed": "2026-12-13",
+  "releases_last_year": 2,
+  "repo": "games-on-whales/wolf",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/games-on-whales/wolf"
+  ],
+  "stars_at_review": 2453,
+  "tests_ci": "Has a tests/ directory and GitHub Actions workflows including linux-build-test.yml and docker-build.yml.",
+  "url": "https://github.com/games-on-whales/wolf",
+  "what_it_is": "A C++ Moonlight-compatible streaming server that runs isolated virtual desktops and games inside Docker containers on a Linux host."
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not replace Godot itself or publish prebuilt tagged releases yet; requires a running Godot 4.4+ editor and local build setup.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed C++ CLI and embedded MCP server for controlling stock Godot 4.4+ editors from coding agents, with tests/ and ci.yml, though early-stage with 31 stars and no tagged releases yet.",
+  "id": "xibbon-xo",
+  "language": "C++",
+  "last_commit": "2026-12-09",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: an MIT-licensed CLI and MCP bridge so coding agents can inspect and edit running Godot 4 projects.",
+  "open_issues": 4,
+  "pushed": "2026-12-09",
+  "releases_last_year": 0,
+  "repo": "xibbon/xo",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/xibbon/xo"
+  ],
+  "stars_at_review": 31,
+  "tests_ci": "Has a tests/ directory and a GitHub Actions ci.yml workflow.",
+  "url": "https://github.com/xibbon/xo",
+  "what_it_is": "A C++ command-line tool and embedded Code-Mode MCP server that lets AI agents inspect and control a running stock Godot 4.4+ editor."
+}

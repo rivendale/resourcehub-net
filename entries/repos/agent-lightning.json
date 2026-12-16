@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not host model weights, replace an agent runtime, or guarantee reward quality; users supply their own agent harness, reward function, and GPU compute.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed agentic reinforcement-learning framework from Microsoft with 19,116 stars, 6 GitHub releases in the past year (latest v1.0.4 on 2026-12-09), active tests/ suite, and GitHub Actions CI.",
+  "id": "agent-lightning",
+  "language": "Python",
+  "last_commit": "2026-12-09",
+  "latest_release": "v1.0.4 (2026-12-09)",
+  "license": "MIT",
+  "measured_against": "Need: an MIT-licensed framework for evaluating and training AI agents against real tool harnesses.",
+  "open_issues": 120,
+  "pushed": "2026-12-09",
+  "releases_last_year": 6,
+  "repo": "microsoft/agent-lightning",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/microsoft/agent-lightning"
+  ],
+  "stars_at_review": 19116,
+  "tests_ci": "Has a tests/ directory, pyproject.toml, and 5 GitHub Actions workflows including tests.yml and skills.yml.",
+  "url": "https://github.com/microsoft/agent-lightning",
+  "what_it_is": "A Python reinforcement-learning framework that wraps existing AI agent harnesses to collect rollouts and optimize prompts or model weights."
+}

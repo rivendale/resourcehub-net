@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not include model weights, fine-tuning pipelines, or hosted API routing; throughput depends on local memory bandwidth and SSD speed.",
+  "focus": "high",
+  "focus_reason": "Apache-2.0 Rust inference engine with 20,555 stars, active daily commits (2026-12-16), 128 tagged releases in the past year (latest @magnitudedev/cli@0.3.34 on 2026-12-15), AGENTS.md, and multi-platform CI.",
+  "id": "magnitude",
+  "language": "Rust",
+  "last_commit": "2026-12-16",
+  "latest_release": "@magnitudedev/cli@0.3.34 (2026-12-15)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: a permissively licensed local inference engine able to run large mixture-of-experts models on consumer hardware.",
+  "open_issues": 84,
+  "pushed": "2026-12-16",
+  "releases_last_year": 128,
+  "repo": "magnitudedev/magnitude",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/magnitudedev/magnitude"
+  ],
+  "stars_at_review": 20555,
+  "tests_ci": "Has vitest.workspace.ts, packages/ tests, and GitHub Actions workflows including desktop-native.yml and docker-image.yml.",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "what_it_is": "An open-source Rust inference engine that streams large model weights across GPU, system RAM, and SSD so they can run on consumer Macs and PCs."
+}
