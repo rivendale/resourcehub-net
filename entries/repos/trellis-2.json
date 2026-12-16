@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Per the upstream README, the code is tested only on Linux with an NVIDIA CUDA GPU of at least 24 GB VRAM (verified on A100/H100); does not rig or animate generated meshes, and rendering dependencies nvdiffrast and nvdiffrec carry separate upstream licenses.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed 4B image-to-3D generation repository and weights (HF TRELLIS.2-4B also MIT) with 13,745 stars and last commit on 2026-06-05. Per the upstream README, tested only on Linux with a 24 GB+ NVIDIA CUDA GPU; has no GitHub releases or root test directory, and depends on nvdiffrast/nvdiffrec under separate terms.",
+  "id": "trellis-2",
+  "language": "Python",
+  "last_commit": "2026-06-05",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: an open-weight image-to-3D mesh and PBR texture generation pipeline for 3D asset prototyping.",
+  "open_issues": 135,
+  "pushed": "2026-07-10",
+  "releases_last_year": 0,
+  "repo": "microsoft/TRELLIS.2",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/microsoft/TRELLIS.2",
+    "https://github.com/microsoft/TRELLIS.2/blob/main/LICENSE",
+    "https://huggingface.co/microsoft/TRELLIS.2-4B"
+  ],
+  "stars_at_review": 13745,
+  "tests_ci": "No unit test directory at repository root; .github/workflows contains one CodeQL workflow (codeql.yml).",
+  "url": "https://github.com/microsoft/TRELLIS.2",
+  "what_it_is": "Image-to-3D asset generation code and O-Voxel structured-latent pipeline from Microsoft Research, paired with the 4-billion-parameter TRELLIS.2-4B weights for generating textured 3D meshes up to 1536^3 resolution."
+}

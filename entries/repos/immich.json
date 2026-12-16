@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Self-hosted server and companion apps only; does not provide hosted cloud storage. Licensed under AGPL-3.0; see the license for network-use terms.",
+  "focus": "high",
+  "focus_reason": "Actively maintained AGPL-3.0 self-hosted photo and video server with 121,627 stars, commits on 2026-12-16, 52 releases in the past year (latest pre-release v4.0.0-rc.3 on 2026-12-16), and 27 workflow files under .github/workflows. Licensed under AGPL-3.0; see the license for network-use terms.",
+  "id": "immich",
+  "language": "TypeScript",
+  "last_commit": "2026-12-16",
+  "latest_release": "v4.0.0-rc.3 (2026-12-16, pre-release)",
+  "license": "AGPL-3.0",
+  "measured_against": "Need: a self-hosted photo and video backup and library server with web and mobile clients.",
+  "open_issues": 471,
+  "pushed": "2026-12-16",
+  "releases_last_year": 52,
+  "repo": "immich-app/immich",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/immich-app/immich",
+    "https://github.com/immich-app/immich/blob/main/LICENSE"
+  ],
+  "stars_at_review": 121627,
+  "tests_ci": "Unit, integration and end-to-end tests under server/test and e2e/; 27 workflow files under .github/workflows including CodeQL, Docker, mobile and OpenAPI checks.",
+  "url": "https://github.com/immich-app/immich",
+  "what_it_is": "A self-hosted photo and video management server with web, CLI, and mobile backup clients written primarily in TypeScript."
+}

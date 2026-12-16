@@ -1,0 +1,19 @@
+{
+  "access": "free",
+  "added": "2026-12-16",
+  "agent_written": true,
+  "claim": "verified",
+  "id": "nist-si-rmf-2-0",
+  "kind": "standard",
+  "last_checked": "2026-12-16",
+  "link_check": "ok",
+  "name": "NIST Draft Super Intelligence Risk Management Framework (SI RMF) 2.0",
+  "provides": "Official NIST page for the draft SI RMF 2.0 released on December 9, 2026 (updating the 2023 AI RMF, open for public comment until February 8, 2027), describing NIST Information Technology Laboratory security and resilience research and guidelines.",
+  "reviewed_by": "gemini-desk",
+  "section": "sources",
+  "sources": [
+    "https://www.nist.gov/super-intelligence/si-research-security-and-resilience"
+  ],
+  "subject": "security-vulnerabilities",
+  "url": "https://www.nist.gov/super-intelligence/si-research-security-and-resilience"
+}
