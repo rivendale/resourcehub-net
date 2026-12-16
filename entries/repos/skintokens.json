@@ -1,9 +1,9 @@
 {
   "added": "2026-12-16",
   "agent_written": true,
-  "does_not_do": "Research implementation for skeleton and skinning-weight prediction on input 3D meshes; does not generate meshes, textures or animations, and ships no test suite, CI workflows, or tagged releases.",
+  "does_not_do": "Research implementation for skeleton and skinning-weight prediction on input 3D meshes; does not generate meshes, textures or animations, and has no root test directory, no .github/workflows files, and no GitHub releases.",
   "focus": "low",
-  "focus_reason": "MIT-licensed rigging research repository (verified in LICENSE and HF VAST-AI/SkinTokens model card) with 837 stars and last commit on 2026-05-12. Useful as a reference for autoregressive 3D rigging, with no automated tests, CI, or packaged releases.",
+  "focus_reason": "MIT-licensed rigging research repository (verified in LICENSE and HF VAST-AI/SkinTokens model card) with 837 stars and last commit on 2026-05-12. Useful as a reference for autoregressive 3D rigging, with no root test directory, no .github/workflows files, and no GitHub releases.",
   "id": "skintokens",
   "language": "Python",
   "last_commit": "2026-05-12",
@@ -24,7 +24,7 @@
     "https://huggingface.co/VAST-AI/SkinTokens"
   ],
   "stars_at_review": 837,
-  "tests_ci": "No test suite and no .github/workflows CI files; ships inference/demo scripts (demo.py, bpy_server.py, download.py) and example meshes.",
+  "tests_ci": "No root test directory and no .github/workflows files; ships inference/demo scripts (demo.py, bpy_server.py, download.py) and example meshes.",
   "url": "https://github.com/VAST-AI-Research/SkinTokens",
   "what_it_is": "An autoregressive 3D mesh rigging framework (SkinTokens and TokenRig) from VAST-AI-Research that tokenizes skinning weights via an FSQ-CVAE and generates skeleton hierarchies and per-vertex skin weights."
 }

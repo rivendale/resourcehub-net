@@ -3,7 +3,7 @@
   "agent_written": true,
   "does_not_do": "Streams only audio libraries you already own and host; does not provide music catalogs, photo/video management, or hosted cloud infrastructure, and GPL-3.0 is a copyleft license.",
   "focus": "high",
-  "focus_reason": "Actively maintained GPL-3.0 Go music server with 25,377 stars, commits on 2026-12-16, 14 releases in the past year (latest v0.65.0 on 2026-11-29), Go unit tests across packages, and 13 CI workflow/script files under .github/workflows.",
+  "focus_reason": "Actively maintained GPL-3.0 Go music server with 25,377 stars, commits on 2026-12-16, 14 releases in the past year (latest v0.65.0 on 2026-11-29), Go unit tests across packages, and 13 workflow and helper files under .github/workflows.",
   "id": "navidrome",
   "language": "Go",
   "last_commit": "2026-12-16",

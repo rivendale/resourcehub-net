@@ -1,9 +1,9 @@
 {
   "added": "2026-12-16",
   "agent_written": true,
-  "does_not_do": "Tested only on Linux with an NVIDIA CUDA GPU of at least 24 GB VRAM (verified on A100/H100); does not rig or animate generated meshes, and rendering dependencies nvdiffrast and nvdiffrec carry separate upstream licenses.",
+  "does_not_do": "Per the upstream README, the code is tested only on Linux with an NVIDIA CUDA GPU of at least 24 GB VRAM (verified on A100/H100); does not rig or animate generated meshes, and rendering dependencies nvdiffrast and nvdiffrec carry separate upstream licenses.",
   "focus": "medium",
-  "focus_reason": "MIT-licensed 4B image-to-3D generation repository and weights (HF TRELLIS.2-4B also MIT) with 13,745 stars and last commit on 2026-06-05. Requires a 24 GB+ NVIDIA CUDA GPU on Linux, has no tagged releases or root test suite, and depends on nvdiffrast/nvdiffrec under separate terms.",
+  "focus_reason": "MIT-licensed 4B image-to-3D generation repository and weights (HF TRELLIS.2-4B also MIT) with 13,745 stars and last commit on 2026-06-05. Per the upstream README, tested only on Linux with a 24 GB+ NVIDIA CUDA GPU; has no GitHub releases or root test directory, and depends on nvdiffrast/nvdiffrec under separate terms.",
   "id": "trellis-2",
   "language": "Python",
   "last_commit": "2026-06-05",
