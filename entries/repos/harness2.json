@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not train or update model weights, is not an officially supported Google product, ships no hosted runtime or tagged releases, and third-party code under third_party/, benchmarks, and datasets retain upstream licenses.",
+  "focus": "medium",
+  "focus_reason": "Apache-2.0 repository (verified in LICENSE) with 29,122 stars, last commit on 2026-11-02, and 15 pytest files under tests/. Publishes no GitHub releases or CI workflows and is marked as a research release rather than a supported Google product.",
+  "id": "harness2",
+  "language": "Python",
+  "last_commit": "2026-11-02",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "measured_against": "Need: an open-source framework for iterating on agent prompts, tools, and orchestration harnesses while keeping model weights fixed.",
+  "open_issues": 55,
+  "pushed": "2026-11-02",
+  "releases_last_year": 0,
+  "repo": "google-research/harness2",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/google-research/harness2",
+    "https://github.com/google-research/harness2/blob/main/LICENSE"
+  ],
+  "stars_at_review": 29122,
+  "tests_ci": "15 pytest test files under tests/ covering runner, proposer, judge, stage retry and rollout isolation; no .github/workflows CI files.",
+  "url": "https://github.com/google-research/harness2",
+  "what_it_is": "A Python framework from Google Research for recursive agent harnessing that refines prompts, tools, memory, and orchestration across tasks via contrastive Propose-Probe-Compose loops without changing model weights."
+}

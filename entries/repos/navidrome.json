@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Streams only audio libraries you already own and host; does not provide music catalogs, photo/video management, or hosted cloud infrastructure, and GPL-3.0 is a copyleft license.",
+  "focus": "high",
+  "focus_reason": "Actively maintained GPL-3.0 Go music server with 25,377 stars, commits on 2026-12-16, 14 releases in the past year (latest v0.65.0 on 2026-11-29), Go unit tests across packages, and 13 CI workflow/script files under .github/workflows.",
+  "id": "navidrome",
+  "language": "Go",
+  "last_commit": "2026-12-16",
+  "latest_release": "v0.65.0 (2026-11-29)",
+  "license": "GPL-3.0",
+  "measured_against": "Need: a lightweight self-hosted personal music server compatible with Subsonic/OpenSubsonic clients.",
+  "open_issues": 112,
+  "pushed": "2026-12-16",
+  "releases_last_year": 14,
+  "repo": "navidrome/navidrome",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/navidrome/navidrome",
+    "https://github.com/navidrome/navidrome/blob/master/LICENSE"
+  ],
+  "stars_at_review": 25377,
+  "tests_ci": "Go unit test suites across core/ and package directories; 13 workflow and helper files under .github/workflows including pipeline.yml and coverage-on-pr.yml.",
+  "url": "https://github.com/navidrome/navidrome",
+  "what_it_is": "A self-hosted personal music streaming server written in Go with a web interface and Subsonic/OpenSubsonic API compatibility."
+}

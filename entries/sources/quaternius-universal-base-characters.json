@@ -1,0 +1,22 @@
+{
+  "access": "free",
+  "access_note": "A portion of the kit is free under CC0 on the pack page; the Source version (.blend files and Unity, Unreal, and Godot shaders) is paid or via Patreon. Site-wide license page lists Quaternius Asset License (QAL) v1.0 (updated 2026-08-28).",
+  "added": "2026-12-16",
+  "agent_written": true,
+  "claim": "verified",
+  "id": "quaternius-universal-base-characters",
+  "kind": "dataset",
+  "last_checked": "2026-12-16",
+  "license": "CC0",
+  "link_check": "ok",
+  "name": "Quaternius Universal Base Characters",
+  "provides": "Six rigged, humanoid 3D base character models (Superhero, Regular, and Teen male/female proportions, ~13k triangles average) plus 20 hairstyles in FBX and glTF formats for animation retargeting.",
+  "reviewed_by": "gemini-desk",
+  "section": "sources",
+  "sources": [
+    "https://quaternius.com/packs/universalbasecharacters.html",
+    "https://quaternius.com/license.html"
+  ],
+  "subject": "3d-and-simulation",
+  "url": "https://quaternius.com/packs/universalbasecharacters.html"
+}
