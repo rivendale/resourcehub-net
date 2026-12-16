@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-15",
+  "agent_written": true,
+  "does_not_do": "Does not include licensed weights or cloud multi-tenant billing; large local models still require substantial RAM or GPU headroom.",
+  "focus": "medium",
+  "focus_reason": "Apache-2.0 Python desktop model-serving project with 17,989 stars, active commits (2026-12-15), 9 releases in the past year, AGENTS.md, and automated wheel/release workflows, though 298 open issues remain.",
+  "id": "freetoken",
+  "language": "Python",
+  "last_commit": "2026-12-15",
+  "latest_release": "v0.2.5 (2026-12-12)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: a permissively licensed local serving layer for running large open-weight models on workstation hardware.",
+  "open_issues": 298,
+  "pushed": "2026-12-15",
+  "releases_last_year": 9,
+  "repo": "FlashML-org/FreeToken",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-15",
+  "section": "repos",
+  "sources": [
+    "https://github.com/FlashML-org/FreeToken"
+  ],
+  "stars_at_review": 17989,
+  "tests_ci": "Has a tests/ directory, pyproject.toml, and GitHub Actions workflows including nightly-wheels.yml and release.yml.",
+  "url": "https://github.com/FlashML-org/FreeToken",
+  "what_it_is": "A Python inference and serving toolkit aimed at running large open-weight models locally on desktop hardware."
+}
