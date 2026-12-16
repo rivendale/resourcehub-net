@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not ship an integrated visual scene editor out of the box (editor tooling is still evolving) or eliminate Rust compile-time overhead for rapid browser prototypes.",
+  "focus": "high",
+  "focus_reason": "Dual-licensed MIT OR Apache-2.0 Rust ECS game engine with 50,489 stars, active daily commits (2026-12-16), 13 releases in the past year (latest v0.20.1 on 2026-10-28), and 14 GitHub Actions CI workflows.",
+  "id": "bevy",
+  "language": "Rust",
+  "last_commit": "2026-12-16",
+  "latest_release": "v0.20.1 (2026-10-28)",
+  "license": "MIT OR Apache-2.0",
+  "measured_against": "Need: a permissively licensed, data-driven Rust game engine capable of deterministic simulation cores and WebAssembly targets.",
+  "open_issues": 3624,
+  "pushed": "2026-12-16",
+  "releases_last_year": 13,
+  "repo": "bevyengine/bevy",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/bevyengine/bevy"
+  ],
+  "stars_at_review": 50489,
+  "tests_ci": "Maintains 14 GitHub Actions workflows including ci.yml, docs.yml, and dependencies.yml.",
+  "url": "https://github.com/bevyengine/bevy",
+  "what_it_is": "A data-driven Entity Component System (ECS) game engine written in Rust targeting desktop, mobile, and WebAssembly."
+}

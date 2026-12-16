@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not render graphics or provide a full game loop; it is strictly a 2D/3D physics engine paired with an external renderer or engine.",
+  "focus": "high",
+  "focus_reason": "Apache-2.0 deterministic Rust 2D/3D physics engine with 6,335 stars, active maintenance (pushed 2026-11-01), WebAssembly bindings, and 8 CI workflows covering Bevy, C, and Python bindings.",
+  "id": "rapier",
+  "language": "Rust",
+  "last_commit": "2026-10-10",
+  "latest_release": "0.36.1 on crates.io (2026-10-10)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: cross-platform deterministic 2D/3D collision and rigid-body physics that compiles cleanly to WebAssembly for browser games.",
+  "open_issues": 129,
+  "pushed": "2026-11-01",
+  "releases_last_year": 12,
+  "repo": "dimforge/rapier",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/dimforge/rapier"
+  ],
+  "stars_at_review": 6335,
+  "tests_ci": "Maintains 8 GitHub Actions workflows including bevy-rapier.yml, c-bindings.yml, and python-bindings.yml; releases are published primarily via crates.io.",
+  "url": "https://github.com/dimforge/rapier",
+  "what_it_is": "Fast 2D and 3D physics engines written in Rust with optional cross-platform determinism and official WebAssembly/JavaScript bindings."
+}

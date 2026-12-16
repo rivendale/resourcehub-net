@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not serve as a general-purpose NLE or real-time 3D game renderer; complex scenes require local Python/Cairo/LaTeX dependencies and offline render time.",
+  "focus": "high",
+  "focus_reason": "MIT community-maintained Python math and diagram animation engine with 44,214 stars, active commits (pushed 2026-12-13), 7 releases in the past year (latest v0.30.0a1 on 2026-11-22), and 7 CI workflows including ci.yml and codeql.yml.",
+  "id": "manim-community",
+  "language": "Python",
+  "last_commit": "2026-11-30",
+  "latest_release": "v0.30.0a1 (2026-11-22)",
+  "license": "MIT",
+  "measured_against": "Need: deterministic code-driven visual explainers for financial, technical, and educational short videos.",
+  "open_issues": 442,
+  "pushed": "2026-12-13",
+  "releases_last_year": 7,
+  "repo": "ManimCommunity/manim",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/ManimCommunity/manim"
+  ],
+  "stars_at_review": 44214,
+  "tests_ci": "Maintains 7 GitHub Actions workflows including ci.yml, codeql.yml, and documentation checks.",
+  "url": "https://github.com/ManimCommunity/manim",
+  "what_it_is": "The community-maintained Python framework for creating programmatic mathematical, data, and conceptual animations."
+}

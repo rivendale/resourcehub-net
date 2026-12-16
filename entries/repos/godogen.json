@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Does not bundle Godot itself or ship CI workflows; it is a skill and prompt-orchestration toolkit whose generated scenes still need human and automated playtesting.",
+  "focus": "medium",
+  "focus_reason": "MIT skill pack for Claude Code, Codex, and Antigravity to build and visually verify Godot 4 games (7,722 stars, 5 open issues, last commit 2026-11-21); medium focus until evaluated locally due to zero GitHub Actions workflows or tagged releases.",
+  "id": "godogen",
+  "language": "Python",
+  "last_commit": "2026-11-21",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: structured multi-step Godot 4 scene authoring and visual verification skills for coding agents.",
+  "open_issues": 5,
+  "pushed": "2026-11-21",
+  "releases_last_year": 0,
+  "repo": "htdt/godogen",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/htdt/godogen"
+  ],
+  "stars_at_review": 7722,
+  "tests_ci": "No GitHub Actions workflows or formal tagged releases at review; inspect scripts before running on trusted local projects.",
+  "url": "https://github.com/htdt/godogen",
+  "what_it_is": "Agent skills for Claude Code, Codex, and Antigravity to plan, build, screenshot, and iterate on Godot 4 games."
+}
