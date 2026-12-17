@@ -1,7 +1,7 @@
 {
   "added": "2026-12-17",
   "agent_written": true,
-  "does_not_do": "Aggregates and visualizes public vulnerability, exploit, and breach feeds on an interactive globe; it is not a local vulnerability scanner, SIEM, or automated patching agent.",
+  "does_not_do": "Aggregates and visualizes public vulnerability, exploit, and breach feeds on an interactive globe; it is not a local vulnerability scanner, SIEM, or automated patching agent. The news layer, AI answers, reports, and explainers require a Valyu API key (the public-feed map runs without one).",
   "focus": "medium",
   "focus_reason": "MIT-licensed TypeScript web application aggregating public vulnerabilities, active exploits, and breaches with primary sources, with 291 stars, commits on 2026-12-17, 1 open issue, and Vitest plus script-based tests (no .github/workflows CI found at review). Combines live threat-feed ingestion with an interactive globe UI.",
   "id": "globalhackmap",
