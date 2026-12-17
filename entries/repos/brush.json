@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Trains and renders 3D Gaussian Splats rather than rigged triangle meshes; does not replace photogrammetry camera-pose estimation (expects posed input data such as COLMAP) and had 0 GitHub releases in the past 365 days.",
+  "focus": "medium",
+  "focus_reason": "Apache-2.0 Rust 3D Gaussian Splatting engine with 5,538 stars, commits on 2026-12-16, and 3 workflow files under .github/workflows. Per the upstream README, runs via WebGPU and Burn across macOS, Windows, Linux, AMD/Nvidia/Intel GPUs, Android, and browsers (currently Chrome 134+ on Windows and macOS) without requiring NVIDIA CUDA; latest GitHub release is v0.3.0 (2025-09-14).",
+  "id": "brush",
+  "language": "Rust",
+  "last_commit": "2026-12-16",
+  "latest_release": "v0.3.0 (2025-09-14)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: a cross-platform 3D Gaussian Splatting reconstruction and viewing engine that runs on non-CUDA GPUs and browsers.",
+  "open_issues": 39,
+  "pushed": "2026-12-16",
+  "releases_last_year": 0,
+  "repo": "ArthurBrussee/brush",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/ArthurBrussee/brush",
+    "https://github.com/ArthurBrussee/brush/blob/main/LICENSE"
+  ],
+  "stars_at_review": 5538,
+  "tests_ci": "Rust workspace crates including brush-bench-test; 3 workflow files under .github/workflows (ci.yml, release.yml, spelling_and_links.yml).",
+  "url": "https://github.com/ArthurBrussee/brush",
+  "what_it_is": "A 3D Gaussian Splatting reconstruction and rendering engine written in Rust using Burn and WebGPU."
+}

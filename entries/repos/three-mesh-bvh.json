@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Provides bounding volume hierarchy (BVH) spatial queries and raycasting for Three.js meshes; does not provide full rigid-body physics, character controllers, or asset loading.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed Three.js spatial query library with 3,650 stars, commits on 2026-12-14, 17 GitHub releases in the past year (latest v0.10.1 on 2026-12-09), Vitest suite under test/, and 3 workflow files under .github/workflows.",
+  "id": "three-mesh-bvh",
+  "language": "JavaScript",
+  "last_commit": "2026-12-14",
+  "latest_release": "v0.10.1 (2026-12-09)",
+  "license": "MIT",
+  "measured_against": "Need: fast raycasting and mesh collision queries against detailed Three.js geometry in browser games.",
+  "open_issues": 88,
+  "pushed": "2026-12-16",
+  "releases_last_year": 17,
+  "repo": "gkjohnson/three-mesh-bvh",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/gkjohnson/three-mesh-bvh",
+    "https://github.com/gkjohnson/three-mesh-bvh/blob/master/LICENSE"
+  ],
+  "stars_at_review": 3650,
+  "tests_ci": "Vitest test suite under test/ (vitest.config.js); 3 workflow files under .github/workflows (node.js.yml, examples-build.yml, codeql.yml).",
+  "url": "https://github.com/gkjohnson/three-mesh-bvh",
+  "what_it_is": "A Bounding Volume Hierarchy (BVH) implementation in JavaScript for accelerating raycasting and spatial queries against Three.js BufferGeometry meshes."
+}

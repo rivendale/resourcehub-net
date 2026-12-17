@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-16",
+  "agent_written": true,
+  "does_not_do": "Operates on glTF 2.0 assets only; does not convert proprietary formats such as FBX or BLEND directly, and is not a 3D renderer or authoring editor.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed glTF 2.0 optimization SDK and CLI with 2,176 stars, commits on 2026-12-10, 9 npm releases of @gltf-transform/core in the past year (latest 4.5.1 on 2026-09-28), package tests, and 1 workflow file under .github/workflows. Useful for shrinking web and mobile 3D assets via Draco, Meshopt, and texture compression.",
+  "id": "gltf-transform",
+  "language": "TypeScript",
+  "last_commit": "2026-12-10",
+  "latest_release": "4.5.1 (2026-09-28, npm @gltf-transform/core)",
+  "license": "MIT",
+  "measured_against": "Need: a scriptable glTF 2.0 asset optimization and compression pipeline for browser and mobile 3D games.",
+  "open_issues": 66,
+  "pushed": "2026-12-10",
+  "releases_last_year": 9,
+  "repo": "donmccurdy/glTF-Transform",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-16",
+  "section": "repos",
+  "sources": [
+    "https://github.com/donmccurdy/glTF-Transform",
+    "https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md",
+    "https://www.npmjs.com/package/@gltf-transform/core"
+  ],
+  "stars_at_review": 2176,
+  "tests_ci": "Package test suites and shared test-utils under packages/; 1 workflow file under .github/workflows (ci.yml).",
+  "url": "https://github.com/donmccurdy/glTF-Transform",
+  "what_it_is": "A glTF 2.0 SDK and CLI in TypeScript for reading, inspecting, transforming, and compressing 3D models on Web and Node.js."
+}
