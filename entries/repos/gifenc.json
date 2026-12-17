@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Encodes RGB/RGBA pixels or pre-indexed bitmaps into GIF bytes only; it does not decode GIFs, capture canvas frames automatically, or encode MP4/WebM video.",
+  "focus": "low",
+  "focus_reason": "MIT-licensed pure-JavaScript GIF encoder with 608 stars, small footprint, and a test/ directory, with quiet upstream activity (last commit 2024-09-19, 0 releases in the past year, latest npm 1.0.3 on 2021-03-07, no GitHub Actions CI). Covers browser-side GIF export with zero native or WASM dependencies.",
+  "id": "gifenc",
+  "language": "JavaScript",
+  "last_commit": "2024-09-19",
+  "latest_release": "1.0.3 (2021-03-07, npm gifenc)",
+  "license": "MIT",
+  "measured_against": "Need: a lightweight, zero-dependency client-side GIF encoder for browser game capture and shareable clips.",
+  "open_issues": 9,
+  "pushed": "2024-09-19",
+  "releases_last_year": 0,
+  "repo": "mattdesl/gifenc",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/mattdesl/gifenc",
+    "https://github.com/mattdesl/gifenc/blob/master/LICENSE.md",
+    "https://www.npmjs.com/package/gifenc"
+  ],
+  "stars_at_review": 608,
+  "tests_ci": "Contains a test/ directory; no .github/workflows CI found at review.",
+  "url": "https://github.com/mattdesl/gifenc",
+  "what_it_is": "Fast, zero-dependency pure-JavaScript GIF encoder and palette quantizer for browser and Node.js."
+}

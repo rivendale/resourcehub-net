@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Specifies and SDK-wraps multi-client session synchronization only; it is not an LLM inference server, model router, or opinionated coding agent harness.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed open protocol and multi-language SDKs from Microsoft/GitHub for decoupling long-running agent server processes from IDE, CLI, and mobile clients via synchronized state, with 523 stars, commits on 2026-12-14, 33 GitHub releases in the past year (latest v1.1.0 on 2026-11-13), schema validation, and 7 workflows under .github/workflows (including ci.yml).",
+  "id": "agent-host-protocol",
+  "language": "TypeScript",
+  "last_commit": "2026-12-14",
+  "latest_release": "v1.1.0 (2026-11-13)",
+  "license": "MIT",
+  "measured_against": "Need: an open, language-agnostic protocol for synchronizing long-running AI agent sessions across desktop, terminal, and mobile clients.",
+  "open_issues": 66,
+  "pushed": "2026-12-14",
+  "releases_last_year": 33,
+  "repo": "microsoft/agent-host-protocol",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/microsoft/agent-host-protocol",
+    "https://github.com/microsoft/agent-host-protocol/blob/main/LICENSE",
+    "https://www.infoq.com/news/2026/12/github-agent-host-protocol/"
+  ],
+  "stars_at_review": 523,
+  "tests_ci": "Schema and multi-language client builds checked by 7 workflows under .github/workflows (including ci.yml and format-generated.yml).",
+  "url": "https://github.com/microsoft/agent-host-protocol",
+  "what_it_is": "Open protocol specification and client/server SDKs for synchronized multi-client state over long-running AI agent sessions."
+}

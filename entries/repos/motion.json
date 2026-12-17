@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Handles DOM, SVG, and React UI animations; it is not a 3D WebGL scene renderer or timeline video editor.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed animation library for React and vanilla JavaScript (formerly Framer Motion) with 36,847 stars, commits on 2026-12-15, 113 npm releases of motion in the past year (97 stable; latest 15.0.3 on 2026-12-15), and automated test suites under tests/ and CircleCI. Covers spring physics, layout transitions, and gesture-driven UI motion in web apps and browser games.",
+  "id": "motion",
+  "language": "TypeScript",
+  "last_commit": "2026-12-15",
+  "latest_release": "15.0.3 (2026-12-15, npm motion)",
+  "license": "MIT",
+  "measured_against": "Need: a fast, spring-physics web and React animation library for UI feedback without heavy video-engine dependencies.",
+  "open_issues": 7,
+  "pushed": "2026-12-15",
+  "releases_last_year": 113,
+  "repo": "motiondivision/motion",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/motiondivision/motion",
+    "https://github.com/motiondivision/motion/blob/main/LICENSE.md",
+    "https://www.npmjs.com/package/motion"
+  ],
+  "stars_at_review": 36847,
+  "tests_ci": "Test suites under tests/ and package directories; CI configured under .circleci/ plus claude.yml under .github/workflows.",
+  "url": "https://github.com/motiondivision/motion",
+  "what_it_is": "Production animation library for JavaScript and React supporting springs, layout transitions, gestures, and hardware-accelerated keyframes."
+}

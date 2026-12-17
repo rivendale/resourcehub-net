@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Provides prompt skills and helper scripts only; it is not a game engine, runtime library, or automated visual test suite.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed focused skill pack for Three.js browser games with 3,832 stars, commits on 2026-12-10, 2 open issues, and 5 test files under scripts/tests/. No GitHub releases or .github/workflows CI were present at review.",
+  "id": "threejs-game-skills",
+  "language": "Python",
+  "last_commit": "2026-12-10",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: concise, reusable agent skill checklists for building and QA-checking Three.js browser games.",
+  "open_issues": 2,
+  "pushed": "2026-12-10",
+  "releases_last_year": 0,
+  "repo": "majidmanzarpour/threejs-game-skills",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/majidmanzarpour/threejs-game-skills",
+    "https://github.com/majidmanzarpour/threejs-game-skills/blob/main/LICENSE"
+  ],
+  "stars_at_review": 3832,
+  "tests_ci": "Contains 5 test files under scripts/tests/ plus validation scripts under scripts/; no .github/workflows CI found at review.",
+  "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+  "what_it_is": "Agent skills and helper scripts targeting Three.js browser game architecture, visual polish, UI, and playtest QA."
+}
