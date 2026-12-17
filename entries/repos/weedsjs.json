@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Generates procedural foliage geometry and shaders for Three.js (WebGL 2 and WebGPU) only; it is not a full game engine, terrain physics engine, or DCC authoring suite.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed procedural vegetation library for Three.js (WebGL 2 and WebGPU) covering grass, row crops, vineyards, and wildflower habitats, with 123 stars, commits on 2026-12-17, 0 open issues, test suites under test/, and a GitHub Actions workflow (.github/workflows/pages.yml) that runs npm test and npm run build on pushes to main.",
+  "id": "weedsjs",
+  "language": "JavaScript",
+  "last_commit": "2026-12-17",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: a permissively licensed procedural grass, crop, and foliage library for Three.js and WebGPU browser games.",
+  "open_issues": 0,
+  "pushed": "2026-12-17",
+  "releases_last_year": 0,
+  "repo": "maxliebscher/WeedsJS",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/maxliebscher/WeedsJS",
+    "https://github.com/maxliebscher/WeedsJS/blob/main/LICENSE"
+  ],
+  "stars_at_review": 123,
+  "tests_ci": "Multiple .test.mjs unit test suites under test/; .github/workflows/pages.yml runs npm test and npm run build before Pages deployment.",
+  "url": "https://github.com/maxliebscher/WeedsJS",
+  "what_it_is": "Procedural grass, row crops, vineyards, and wildflower habitat generator in JavaScript for Three.js and WebGPU."
+}

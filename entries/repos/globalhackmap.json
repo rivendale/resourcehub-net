@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Aggregates and visualizes public vulnerability, exploit, and breach feeds on an interactive globe; it is not a local vulnerability scanner, SIEM, or automated patching agent.",
+  "focus": "medium",
+  "focus_reason": "MIT-licensed TypeScript web application aggregating public vulnerabilities, active exploits, and breaches with primary sources, with 291 stars, commits on 2026-12-17, 1 open issue, and Vitest plus script-based tests (no .github/workflows CI found at review). Combines live threat-feed ingestion with an interactive globe UI.",
+  "id": "globalhackmap",
+  "language": "TypeScript",
+  "last_commit": "2026-12-17",
+  "latest_release": null,
+  "license": "MIT",
+  "measured_against": "Need: an open-source, permissively licensed live vulnerability and breach feed aggregator and visualizer.",
+  "open_issues": 1,
+  "pushed": "2026-12-17",
+  "releases_last_year": 0,
+  "repo": "yorkeccak/globalhackmap",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/yorkeccak/globalhackmap",
+    "https://github.com/yorkeccak/globalhackmap/blob/main/LICENSE"
+  ],
+  "stars_at_review": 291,
+  "tests_ci": "Vitest unit tests (vitest.config.mts, src/lib/__tests__/, src/proxy.test.ts) and browser/MCP test scripts under scripts/; no .github/workflows CI found at review.",
+  "url": "https://github.com/yorkeccak/globalhackmap",
+  "what_it_is": "Interactive TypeScript globe and live feed aggregating public vulnerabilities, active exploits, and breaches with source links."
+}
