@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Supplies agent skill definitions, routing logic, and templates rather than an executable game engine or asset generator.",
+  "focus": "medium",
+  "focus_reason": "Apache-2.0 multi-engine game-dev skill library (Godot, Three.js, Bevy, Unity, Unreal, Phaser) with 16,088 stars, commits on 2026-12-16, 5 GitHub releases in the past year (latest v3.0.1 on 2026-12-14), tests/ and evals/ directories, and ci.yml. Packages 82 skills behind a router so callers can load individual engine skills rather than the whole bundle.",
+  "id": "awesome-gamedev-agent-skills",
+  "language": "Python",
+  "last_commit": "2026-12-16",
+  "latest_release": "v3.0.1 (2026-12-14)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: vetted, permissively licensed game-development skills and router patterns for coding agents across Three.js, Godot, and Bevy.",
+  "open_issues": 7,
+  "pushed": "2026-12-16",
+  "releases_last_year": 5,
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/LICENSE"
+  ],
+  "stars_at_review": 16088,
+  "tests_ci": "Includes tests/ and evals/ directories plus 2 workflows under .github/workflows (ci.yml and pages.yml).",
+  "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "what_it_is": "Collection of 82 game-development agent skills with a skill router and evaluation suite spanning major 2D and 3D engines."
+}

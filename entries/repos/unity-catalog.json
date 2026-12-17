@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Provides catalog metadata, governance APIs, and AI/tool integrations; it does not replace an underlying object store, SQL query engine, or model host.",
+  "focus": "medium",
+  "focus_reason": "Apache-2.0 open multi-modal data and AI catalog with 3,749 stars, commits on 2026-12-17, 8 GitHub releases in the past year (latest v0.8.0 on 2026-12-10), unit/integration/Python/AI test suites, and active GitHub Actions CI. Requires a Java/JVM server runtime alongside its Python and CLI clients.",
+  "id": "unity-catalog",
+  "language": "Java",
+  "last_commit": "2026-12-17",
+  "latest_release": "v0.8.0 (2026-12-10)",
+  "license": "Apache-2.0",
+  "measured_against": "Need: an open, permissively licensed catalog and governance layer for tables, files, functions, and AI agent context.",
+  "open_issues": 327,
+  "pushed": "2026-12-17",
+  "releases_last_year": 8,
+  "repo": "unitycatalog/unitycatalog",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/unitycatalog/unitycatalog",
+    "https://github.com/unitycatalog/unitycatalog/blob/main/LICENSE",
+    "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+  ],
+  "stars_at_review": 3749,
+  "tests_ci": "Dedicated tests/, integration-tests/, and ai/ test suites backed by active workflows under .github/workflows (unit-tests.yml, python-client-tests.yml, ucai-core-tests.yml, lint-check.yml).",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "what_it_is": "Open-source multi-modal catalog in Java/Python for governing tables, volumes, functions, and AI tools across engines."
+}

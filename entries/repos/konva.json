@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "agent_written": true,
+  "does_not_do": "Targets 2D HTML5 Canvas scenes and interactive editors; it does not provide 3D WebGL/WebGPU rendering or built-in rigid-body physics.",
+  "focus": "high",
+  "focus_reason": "MIT-licensed 2D HTML5 Canvas scene-graph framework with 15,336 stars, commits on 2026-12-09, 24 GitHub releases in the past year (latest 10.14.0 on 2026-12-09), 2 open issues, and test.yml CI. Covers interactive 2D diagrams, board/quiz games, and canvas editors.",
+  "id": "konva",
+  "language": "TypeScript",
+  "last_commit": "2026-12-09",
+  "latest_release": "10.14.0 (2026-12-09)",
+  "license": "MIT",
+  "measured_against": "Need: a mature, permissively licensed 2D HTML5 Canvas scene graph with hit detection, layering, and drag-and-drop.",
+  "open_issues": 2,
+  "pushed": "2026-12-09",
+  "releases_last_year": 24,
+  "repo": "konvajs/konva",
+  "reviewed": true,
+  "reviewed_by": "gemini-desk",
+  "reviewed_on": "2026-12-17",
+  "section": "repos",
+  "sources": [
+    "https://github.com/konvajs/konva",
+    "https://github.com/konvajs/konva/blob/master/LICENSE"
+  ],
+  "stars_at_review": 15336,
+  "tests_ci": "Test suite under test/ executed by .github/workflows/test.yml (with release.yml for releases).",
+  "url": "https://github.com/konvajs/konva",
+  "what_it_is": "2D HTML5 Canvas framework in TypeScript supporting layered scene graphs, node events, filters, and animations."
+}
