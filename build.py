@@ -495,6 +495,7 @@ def page(title, body, current=None, desc=""):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/style.css"><script src="/theme.js"></script><link rel="alternate" type="application/rss+xml" title="resourcehub.net" href="/feed.xml">
 </head><body><div class="wrap"><header><a class="home" href="/">resourcehub.net</a><nav>{nav}</nav>{APPEARANCE}</header>
 <main>{body}</main>
@@ -618,6 +619,26 @@ def render(entries, schemas, out):
     write(f"{out}/style.css", CSS)
     write(f"{out}/.nojekyll", "")
     write(f"{out}/robots.txt", "User-agent: *\nAllow: /\n")
+    write(f"{out}/favicon.svg",
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="resourcehub.net">'
+          '<rect width="64" height="64" rx="14" fill="#132a2e"/>'
+          '<rect x="14" y="16" width="16" height="14" rx="3" fill="#5eead4"/>'
+          '<rect x="34" y="16" width="16" height="14" rx="3" fill="#94a3b8"/>'
+          '<rect x="14" y="34" width="36" height="14" rx="3" fill="#f8fafc"/></svg>\n')
+    write(f"{out}/agents.txt",
+          "# resourcehub.net — agent discovery\n"
+          f"Site: {SITE}/\n"
+          f"LLMs: {SITE}/llms.txt\n"
+          f"LLMs-Full: {SITE}/llms-full.txt\n"
+          f"Index-JSON: {SITE}/index.json\n"
+          f"Feed: {SITE}/feed.xml\n"
+          f"Schemas: {SITE}/schemas/<section>.schema.json\n"
+          "Access: public read-only static catalog; no authentication required.\n")
+    write(f"{out}/.well-known/security.txt",
+          "Contact: https://github.com/rivendale/resourcehub-net/security/advisories/new\n"
+          f"Canonical: {SITE}/.well-known/security.txt\n"
+          "Preferred-Languages: en\n"
+          "Expires: 2027-11-30T23:59:59.000Z\n")
     write(f"{out}/filter.js", FILTER_JS)
     write(f"{out}/theme.js", THEME_JS)
     label_of = {s: t for s, t, _ in SECTIONS}

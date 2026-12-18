@@ -282,6 +282,33 @@ try:
     dates = [i.findtext("pubDate") for i in items]
     check("feed-newest-first", [i.findtext("guid") for i in items][0].endswith("ord-2026-intelligence-explosions.json"), str(dates))
     check("no-cname", not os.path.exists(f"{out}/CNAME"))
+    import datetime as _dt
+    sec_fields = {}
+    for ln in open(f"{out}/.well-known/security.txt").read().splitlines():
+        if ":" in ln:
+            k, v = ln.split(":", 1)
+            sec_fields[k.strip()] = v.strip()
+    try:
+        exp_dt = _dt.datetime.fromisoformat(sec_fields.get("Expires", "").replace("Z", "+00:00"))
+        now_utc = _dt.datetime.now(_dt.timezone.utc)
+        exp_ok = exp_dt.tzinfo is not None and now_utc < exp_dt < now_utc + _dt.timedelta(days=366)
+    except ValueError:
+        exp_ok = False
+    sec_ok = (
+        sec_fields.get("Contact", "").startswith(("https://", "mailto:"))
+        and " " not in sec_fields.get("Contact", "")
+        and sec_fields.get("Canonical") == "https://resourcehub.net/.well-known/security.txt"
+        and exp_ok
+    )
+    ag_txt = open(f"{out}/agents.txt").read()
+    ag_targets = ("/llms.txt", "/llms-full.txt", "/index.json", "/feed.xml")
+    ag_ok = all(f"https://resourcehub.net{t}" in ag_txt and os.path.isfile(f"{out}{t}") for t in ag_targets)
+    html_pages = [os.path.join(r, f) for r, _, fs in os.walk(out) for f in fs if f.endswith(".html")]
+    fav_tag = '<link rel="icon" type="image/svg+xml" href="/favicon.svg">'
+    check("web-standards",
+          ET.fromstring(open(f"{out}/favicon.svg").read()).tag == "{http://www.w3.org/2000/svg}svg"
+          and ag_ok and sec_ok and bool(html_pages)
+          and all(fav_tag in open(p_).read() for p_ in html_pages))
     import re as _re
     hrefs = [h for r, _, fs in os.walk(out) for f in fs if f.endswith(".html")
              for h in _re.findall(r'(?:href|src)="([^"]*)"', open(os.path.join(r, f)).read())]
