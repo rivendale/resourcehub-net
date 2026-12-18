@@ -282,6 +282,13 @@ try:
     dates = [i.findtext("pubDate") for i in items]
     check("feed-newest-first", [i.findtext("guid") for i in items][0].endswith("ord-2026-intelligence-explosions.json"), str(dates))
     check("no-cname", not os.path.exists(f"{out}/CNAME"))
+    sec_txt = open(f"{out}/.well-known/security.txt").read()
+    ag_txt = open(f"{out}/agents.txt").read()
+    check("web-standards",
+          ET.fromstring(open(f"{out}/favicon.svg").read()).tag.endswith("svg")
+          and "/llms.txt" in ag_txt
+          and "Contact:" in sec_txt and "Expires:" in sec_txt
+          and 'href="/favicon.svg"' in open(f"{out}/index.html").read())
     import re as _re
     hrefs = [h for r, _, fs in os.walk(out) for f in fs if f.endswith(".html")
              for h in _re.findall(r'(?:href|src)="([^"]*)"', open(os.path.join(r, f)).read())]
