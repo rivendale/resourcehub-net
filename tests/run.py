@@ -282,15 +282,16 @@ try:
     dates = [i.findtext("pubDate") for i in items]
     check("feed-newest-first", [i.findtext("guid") for i in items][0].endswith("ord-2026-intelligence-explosions.json"), str(dates))
     check("no-cname", not os.path.exists(f"{out}/CNAME"))
+    import datetime as _dt
     sec_fields = {}
     for ln in open(f"{out}/.well-known/security.txt").read().splitlines():
         if ":" in ln:
             k, v = ln.split(":", 1)
             sec_fields[k.strip()] = v.strip()
     try:
-        exp_dt = datetime.datetime.fromisoformat(sec_fields.get("Expires", "").replace("Z", "+00:00"))
-        now_utc = datetime.datetime.now(datetime.timezone.utc)
-        exp_ok = exp_dt.tzinfo is not None and now_utc < exp_dt < now_utc + datetime.timedelta(days=366)
+        exp_dt = _dt.datetime.fromisoformat(sec_fields.get("Expires", "").replace("Z", "+00:00"))
+        now_utc = _dt.datetime.now(_dt.timezone.utc)
+        exp_ok = exp_dt.tzinfo is not None and now_utc < exp_dt < now_utc + _dt.timedelta(days=366)
     except ValueError:
         exp_ok = False
     sec_ok = (
